@@ -1,3 +1,5 @@
+import {responsive} from "@/data/photos";
+import stories from "@/app/journal/stories.json";
 const icons = [
   "M9 2h6M12 5v2M12 11v5l3 1M5 7l2 2M20 15a8 8 0 1 1-16 0 8 8 0 1 1 16 0",
   "M5 19L19 5M6 5h13v13",
@@ -53,7 +55,21 @@ export default function TourPage({
   children,
 }: Props & { children: React.ReactNode }) {
   const { name, type, duration, level, km, start, ascent, description } = tour;
-  const cat = "/cycling-trips/" + type.toLowerCase().replaceAll(" ", "-") + "/";
+  
+const guide=stories.find(x=>x.source===tour.path)
+ ||stories.find(x=>x.slug===(
+ type==="E-MTB"?"e-mtb-range-atlas":
+ type==="Gravel"?"gravel-pistes-morocco":
+ type==="Road cycling"?"rent-or-bring-bike-morocco":
+ "morocco-cycling-difficulty"))
+
+const region=[
+ "agafay","essaouira","anti-atlas",
+ "toubkal","imlil","marrakech",
+ "atlantic-coast","atlas-mountains"
+].find(x=>tour.slug.includes(x))
+
+const cat = "/cycling-trips/" + type.toLowerCase().replaceAll(" ", "-") + "/";
   const bike =
     type === "MTB"
       ? "Mountain bike"
@@ -131,7 +147,7 @@ export default function TourPage({
               </a>
             </div>
           </div>
-          <img className="arch" src={photo(tour.path, tour.image)} alt={name} />
+          <img className="arch" fetchPriority="high" {...responsive(photo(tour.path, tour.image),"(max-width:850px) 95vw, 48vw")} alt={name} />
         </div>
       </div>
       <div className="ride-band">
@@ -218,7 +234,45 @@ export default function TourPage({
       </div>
       <div className="suggest">
         <div className="wrap">
-          <h2>More rides you may like</h2>
+          
+<div aria-label="Plan this ride"
+ role="navigation"
+ style={{marginBottom:24}}>
+
+{region&&
+ <a style={{textDecoration:"underline",marginRight:20}}
+ href={"/destinations/"+region+"/"}>
+ {region.replaceAll("-"," ").toUpperCase()} cycling guide
+ </a>
+}
+
+{guide&&
+ <a style={{textDecoration:"underline"}}
+ href={"/journal/"+guide.slug+"/"}>
+ {guide.title}
+ </a>
+}
+
+</div>
+
+<script type="application/ld+json"
+ dangerouslySetInnerHTML={{__html:JSON.stringify({
+ "@context":"https://schema.org",
+ "@type":"BreadcrumbList",
+ itemListElement:[
+ ["Home","/"],
+ ["Cycling Trips","/cycling-trips/"],
+ [type,cat],
+ [name,tour.path]
+ ].map(([n,u],i)=>({
+ "@type":"ListItem",
+ position:i+1,
+ name:n,
+ item:"https://cycling-tours-morocco.com"+u
+ }))
+ }).replaceAll("<","&lt;")}}/>
+
+<h2>More rides you may like</h2>
           <div className="others">
             {tour.related.map((slug,i) => (
               <TourCard key={slug} slug={slug} override={photo(tour.path+"#"+(4+i),getTour(slug).image)} related />

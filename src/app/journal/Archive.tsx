@@ -1,4 +1,5 @@
 "use client";
+import {responsive} from "@/data/photos";
 import {useState} from "react";
 import s from "./journal.module.css";
 type Card = {slug:string,title:string,topic:string,description:string,image:string,terms:string};
@@ -18,7 +19,7 @@ export default function Archive({items}:{items:Card[]}) {
     <p role="status">{shown.length} {shown.length===1?"article":"articles"}</p>
     {!shown.length&&<button className="btn" onClick={()=>{setTopic("All");setQuery("")}}>Clear filters</button>}
     <div className="grid">{shown.map(x=><a className="card" key={x.slug} href={"/journal/"+x.slug+"/"}>
-      <img loading="lazy" src={x.image} alt=""/>
+      <img loading="lazy" {...responsive(x.image,"(max-width:740px) 95vw, 32vw")} alt=""/>
       <div className="pad"><small>{x.topic}</small><h3>{x.title}</h3><p>{x.description}</p><strong className={s.read}>Read article ↗</strong></div>
     </a>)}</div>
   </section>

@@ -1,3 +1,4 @@
+import {responsive} from "@/data/photos";
 import { getTour, photo } from "@/data/tours";
 export default function TourCard({
   slug,
@@ -7,7 +8,7 @@ export default function TourCard({
   override?: string; related?: boolean;
 }) {
   const t = getTour(slug);
-  const img = <img loading="lazy" src={override || photo(t.path, t.image)} alt="" />;
+  const img = <img loading="lazy" {...responsive(override || photo(t.path, t.image),"(max-width:740px) 95vw, 32vw")} alt="" />;
   if (related)
     return (
       <a href={t.path}>

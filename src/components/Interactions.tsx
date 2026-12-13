@@ -1,4 +1,5 @@
 "use client";
+import {responsive} from "@/data/photos";
 import { useState, useEffect, useRef, type ReactNode } from "react";
 export function Gallery({ photos }: { photos: string[] }) {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -19,7 +20,7 @@ export function Gallery({ photos }: { photos: string[] }) {
               dialog.current?.showModal();
             }}
           >
-            <img loading="lazy" src={src} alt="" />
+            <img loading="lazy" {...responsive(src,"32vw")} alt="" />
             <span>⤢</span>
           </button>
         ))}
@@ -32,7 +33,7 @@ export function Gallery({ photos }: { photos: string[] }) {
           if (e.key === "ArrowRight") move(1);
         }}
       >
-        <img src={photos[index]} alt={"Cycling photo " + (index + 1)} />
+        <img loading="lazy" src={photos[index]} alt={"Cycling photo " + (index + 1)} />
         <div>
           <button aria-label="Previous image" onClick={() => move(-1)}>
             ←

@@ -1,4 +1,5 @@
 "use client";
+import {responsive} from "@/data/photos";
 import { useState } from "react";
 import { photo } from "@/data/photos";
 const slides = [
@@ -16,7 +17,7 @@ export default function Hero() {
   return (
     <>
       <div className="hero">
-        <img id="photo" src={slides[index][0]} alt={slides[index][1]} />
+        <img id="photo" fetchPriority="high" {...responsive(slides[index][0],"100vw")} alt={slides[index][1]} />
         <div>
           <div className="tag">Guided cycling tours in Morocco</div>
           <h1>
