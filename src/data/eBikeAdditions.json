@@ -1,0 +1,1000 @@
+[
+  {
+    "slug": "atlas-berber-valley-e-bike-2-day",
+    "name": "Atlas Berber Valley E-Bike Tour",
+    "type": "E-MTB",
+    "level": "Beginner",
+    "description": "Ride from Imlil through Azzaden, sleep in Ouirgane and cross the plateau towards Agafay.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride3.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Imlil to Ouirgane via Azzaden",
+        "text": "Transfer from Marrakech to the Imlil valley. Follow the line of the terraces into Azzaden and continue through Tinzert. From the village, a gentler dirt track leads down towards the Ouirgane basin for the evening.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Ouirgane to Agafay via Tizi Ouadou",
+        "text": "Climb on the surfaced road to a viewpoint above Ouirgane. Continue to Tizi Ouadou and cross the plateau towards Lake Lalla Takerkoust. Ride out into the pale hills of Agafay before the return transfer to Marrakech.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-mountains-e-bike-adventure-3-day",
+      "agafay-desert-e-bike-marrakech-1-day",
+      "asni-amizmiz-kik-e-bike-1-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Imlil",
+          "1,740 m"
+        ],
+        [
+          "Tinzert",
+          "Stop 2"
+        ],
+        [
+          "Ouirgane",
+          "Stop 3"
+        ],
+        [
+          "Agafay",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        20,
+        37,
+        65,
+        79
+      ]
+    }
+  },
+  {
+    "slug": "atlas-mountains-e-bike-adventure-3-day",
+    "name": "Atlas Mountains E-Bike Adventure",
+    "type": "E-MTB",
+    "level": "Beginner",
+    "description": "Spend a night in Imlil and a night in Ouirgane on a three-day journey through the mountain villages.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride0.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Marrakech to Imlil",
+        "text": "Travel to the Atlas and climb above Imlil towards the divide with Imenane. Stop at the viewpoint, follow the mountain road and return to the village for your first night.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Azzaden to Ouirgane",
+        "text": "Head into Azzaden for a technical uphill section of around 6 km. Break the climb into manageable stretches and regroup above Ouirgane before taking the mixed roads to the valley floor.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Amizmiz and the return to Marrakech",
+        "text": "Leave Ouirgane on village tracks. Ride across the cultivated foothills towards Amizmiz and finish with an afternoon transfer to Marrakech.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-berber-valley-e-bike-2-day",
+      "morocco-e-bike-adventure-4-day",
+      "atlas-electric-bike-adventure-5-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Imlil",
+          "1,740 m"
+        ],
+        [
+          "Azzaden",
+          "Stop 2"
+        ],
+        [
+          "Ouirgane",
+          "Stop 3"
+        ],
+        [
+          "Amizmiz",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        29,
+        23,
+        65,
+        74
+      ]
+    }
+  },
+  {
+    "slug": "morocco-e-bike-adventure-4-day",
+    "name": "Morocco E-Bike Adventure",
+    "type": "E-MTB",
+    "level": "Beginner",
+    "description": "Explore Ourika and the Imenane Valley before riding west through Ouirgane to Amizmiz.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "view7.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Ourika to Asni and Imlil",
+        "text": "Leave Marrakech for the river road. Ride through the foothills towards Asni and transfer up the valley to Imlil for the night.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imenane circuit",
+        "text": "Climb the bends above Imlil to Tizi n’Tamatert. Descend towards the cultivated slopes of Imenane and follow village lanes before returning to your accommodation.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imlil to Ouirgane",
+        "text": "Link the Azzaden valley paths with Tinzert. Pause above the wooded basin and take the dirt road down to Ouirgane.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Ouirgane to Amizmiz",
+        "text": "Ride between orchards and small settlements on the western side of the foothills. Meet your transfer near Amizmiz for the journey back to Marrakech.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-mountains-e-bike-adventure-3-day",
+      "atlas-electric-bike-adventure-5-day",
+      "atlas-berber-valley-e-bike-2-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Ourika",
+          "Stop 1"
+        ],
+        [
+          "Imlil",
+          "1,740 m"
+        ],
+        [
+          "Ouirgane",
+          "Stop 3"
+        ],
+        [
+          "Amizmiz",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        63,
+        18,
+        60,
+        74
+      ]
+    }
+  },
+  {
+    "slug": "atlas-electric-bike-adventure-5-day",
+    "name": "Atlas Mountains Electric Bike Adventure",
+    "type": "E-MTB",
+    "level": "Beginner to intermediate",
+    "description": "Follow two mountain passes, the olive country around Amizmiz and the tracks into Agafay over five riding days.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride1.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Ourika and Asni",
+        "text": "Transfer out of Marrakech and begin beside the Ourika River. Ride over the hills to Asni and continue by vehicle to your base in Imlil.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Tamatert and Imenane",
+        "text": "Climb steadily to the saddle, stop to look across the terraced villages and ride the Imenane circuit. Return to Imlil for a second night.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imi Oughlad and Tizi n’Tacht",
+        "text": "Drop down the Imlil valley to Imi Oughlad. Take the climbing track to the pass and descend through the river valley towards Ouirgane.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Ouirgane to Amizmiz",
+        "text": "Follow the olive groves and rising tracks towards the hills above Amizmiz. Ride into the settlement for the final mountain night.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Agafay and Marrakech",
+        "text": "Cross the open ground towards Agafay. Follow the desert ridges to the pickup point and travel back to the city later in the afternoon.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "morocco-e-bike-adventure-4-day",
+      "luxury-agafay-atlas-e-bike-6-day",
+      "atlas-mountains-e-bike-adventure-3-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Imlil",
+          "1,740 m"
+        ],
+        [
+          "Tizi n’Tacht",
+          "Stop 2"
+        ],
+        [
+          "Amizmiz",
+          "Stop 3"
+        ],
+        [
+          "Agafay",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        36,
+        16,
+        62,
+        82
+      ]
+    }
+  },
+  {
+    "slug": "luxury-agafay-atlas-e-bike-6-day",
+    "name": "Luxury E-Bike Holiday from Marrakech",
+    "type": "E-MTB",
+    "level": "Beginner",
+    "description": "Start with an Agafay camp stay, explore Ouirgane and finish among the terraces above Imlil.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "view7.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Marrakech to Agafay",
+        "text": "Travel to the stone desert and get acquainted with the bike on the rolling tracks. Finish at the proposed overnight camp as the ridges catch the evening light.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Agafay to Ouirgane",
+        "text": "Ride from the camp towards the Amizmiz valley. The open landscape gives way to farms and wooded slopes as you approach Ouirgane.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Ouirgane valley circuit",
+        "text": "Choose a shorter or longer outing from the hotel. Follow village tracks around the valley and return to the same base in the afternoon.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Into the Imlil valley",
+        "text": "Ride the foothill links towards the higher villages. Use the motor to keep a comfortable rhythm on the last rising stretch into Imlil.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imenane and the pass",
+        "text": "Follow the switchbacks to Tizi n’Tamatert and take in the view of the far valley. Continue through the terraces and return to your mountain base.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Toubkal foothills and Marrakech",
+        "text": "Enjoy a final half-day among the nearby villages. Stop for lunch before transferring back to Marrakech.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-electric-bike-adventure-5-day",
+      "atlas-marrakech-e-bike-week-7-day",
+      "morocco-e-bike-adventure-4-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Agafay",
+          "Stop 1"
+        ],
+        [
+          "Ouirgane",
+          "Stop 2"
+        ],
+        [
+          "Imlil",
+          "1,740 m"
+        ],
+        [
+          "Tamatert",
+          "2,279 m"
+        ]
+      ],
+      "heights": [
+        80,
+        58,
+        36,
+        16
+      ]
+    }
+  },
+  {
+    "slug": "atlas-marrakech-e-bike-week-7-day",
+    "name": "Atlas of Marrakech E-Bike Week",
+    "type": "E-MTB",
+    "level": "Beginner to intermediate",
+    "description": "Five days of assisted riding between Ourika, the high villages of Imenane and the farms around Amizmiz.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride2.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Arrival in Marrakech",
+        "text": "Meet in the city, settle into your accommodation and check the bike arrangements for the next morning.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Ourika to Asni",
+        "text": "Begin beside the Ourika River and climb away from the valley towards Asni. Transfer up to Imlil for the first mountain night.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imenane loop",
+        "text": "Follow the bends to Tamatert and ride into the next valley. Stop where you can see how the fields follow the river before returning to Imlil.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imlil to Ouirgane",
+        "text": "Travel through Azzaden and the settlement of Tinzert. An easier track leads down into the trees around Ouirgane.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "The Amizmiz foothills",
+        "text": "Pass through the olive country west of Ouirgane and continue across the hills towards the villages around Tnirte.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Amizmiz to Marrakech",
+        "text": "Follow the farm tracks out of the valley for a final ride. Meet the return vehicle after lunch and spend the evening in Marrakech.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Departure",
+        "text": "Return any hired equipment and arrange the airport connection around your flight.",
+        "km": 0,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "luxury-agafay-atlas-e-bike-6-day",
+      "atlas-mountains-tnirte-electric-bike-8-day",
+      "luxury-atlas-mountains-e-bike-8-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Ourika",
+          "Stop 1"
+        ],
+        [
+          "Imlil",
+          "1,740 m"
+        ],
+        [
+          "Ouirgane",
+          "Stop 3"
+        ],
+        [
+          "Amizmiz",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        62,
+        19,
+        55,
+        72
+      ]
+    }
+  },
+  {
+    "slug": "atlas-mountains-tnirte-electric-bike-8-day",
+    "name": "Atlas Mountains Electric Bike Tour via Tnirte",
+    "type": "E-MTB",
+    "level": "Beginner to intermediate",
+    "description": "Extend the classic Atlas valley crossing with a plateau ride and an overnight stop around Tnirte.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride3.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Arrival in Marrakech",
+        "text": "Arrive in the city and review the six cycling stages with your group.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Ourika to Imlil via Asni",
+        "text": "Take the transfer to Ourika, warm up by the water and ride over the foothills to Asni. Continue to Imlil for the evening.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imenane and back",
+        "text": "Take the winding road above Imlil and cross towards Imenane. Link the terraced settlements before returning to the upper valley.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Tinzert to Ouirgane",
+        "text": "Leave the high base and follow the route through Azzaden. The final stretch passes Tinzert on the way down towards the reservoir.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Ouirgane to Amizmiz",
+        "text": "Ride through the olive groves and cross the folds in the foothills towards the Amizmiz area.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "The plateau above Tnirte",
+        "text": "Climb towards open country and follow the narrower paths across the slopes. Return to the village area for the night.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Tnirte to Amizmiz centre",
+        "text": "Descend between small settlements to the market town. Finish with lunch and the drive to Marrakech.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Airport departure",
+        "text": "Allow time to collect luggage before leaving the city.",
+        "km": 0,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "luxury-atlas-mountains-e-bike-8-day",
+      "south-morocco-e-bike-adventure-8-day",
+      "high-atlas-e-bike-singletrack-8-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Imlil",
+          "1,740 m"
+        ],
+        [
+          "Ouirgane",
+          "Stop 2"
+        ],
+        [
+          "Tnirte",
+          "Stop 3"
+        ],
+        [
+          "Amizmiz",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        22,
+        59,
+        37,
+        72
+      ]
+    }
+  },
+  {
+    "slug": "luxury-atlas-mountains-e-bike-8-day",
+    "name": "Luxury Atlas Mountains E-Bike Adventure",
+    "type": "E-MTB",
+    "level": "Intermediate",
+    "description": "Combine mountain hotels and village rides with an Agafay crossing and a full day in Marrakech.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "atlas.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Marrakech arrival",
+        "text": "Settle into the city and review bike sizing and luggage plans.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Ourika and the Imlil valley",
+        "text": "Start in Ourika and ride towards Asni. Continue to the mountain hotel in Imlil.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Across to Imenane",
+        "text": "Climb the pass and explore the villages on the far side of the ridge. Return to Imlil for the evening.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imlil to Ouirgane",
+        "text": "Take the Azzaden route past Tinzert and descend on dirt tracks towards the Ouirgane basin.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Amizmiz hills",
+        "text": "Cross olive country and follow the rolling slopes into Amizmiz for the final night outside the city.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Agafay and the plain",
+        "text": "Ride towards the stony desert. Look back at the Atlas before meeting the vehicle for the afternoon return to Marrakech.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Marrakech on foot",
+        "text": "Explore the medina or leave the day free for gardens and markets. Confirm any organised visits separately.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Departure from Marrakech",
+        "text": "Arrange your airport pickup and return hired equipment.",
+        "km": 0,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-mountains-tnirte-electric-bike-8-day",
+      "south-morocco-e-bike-adventure-8-day",
+      "high-atlas-e-bike-singletrack-8-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Imlil",
+          "1,740 m"
+        ],
+        [
+          "Ouirgane",
+          "Stop 2"
+        ],
+        [
+          "Amizmiz",
+          "Stop 3"
+        ],
+        [
+          "Agafay",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        20,
+        55,
+        45,
+        78
+      ]
+    }
+  },
+  {
+    "slug": "south-morocco-e-bike-adventure-8-day",
+    "name": "South Morocco E-Bike Adventure",
+    "type": "E-MTB",
+    "level": "Intermediate",
+    "description": "Cross the southern valleys by E-MTB from the kasbahs of Ounila to the palms of the Drâa.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "view6.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Marrakech arrival",
+        "text": "Prepare for the journey south and confirm equipment and overnight luggage arrangements.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Telouet to Aït Ben Haddou",
+        "text": "Transfer across the High Atlas. Ride through the Ounila Valley towards the earthen architecture of the ksar.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "The Skoura palm groves",
+        "text": "Explore the lanes between cultivated plots, irrigation channels and mud-brick walls. Pause where the palms open onto views of the mountains.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Valley of Roses and Dadès",
+        "text": "Head towards Kelaat M’Gouna and follow the tracks towards the red rock of the Dadès Gorge.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Saghro crossing",
+        "text": "Ride through exposed rocky hills and descend towards N’Kob. The changing surface makes this a day to plan assistance around the longest climb.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Drâa Valley to Zagora",
+        "text": "Follow the gravel connections between villages and palm groves as you travel farther south.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Agdz and Ouarzazate",
+        "text": "Ride one last stretch through the oases before transferring via Ouarzazate and the Atlas to Marrakech.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Airport transfer",
+        "text": "Leave the city after the final overnight stay.",
+        "km": 0,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-mountains-tnirte-electric-bike-8-day",
+      "luxury-atlas-mountains-e-bike-8-day",
+      "high-atlas-e-bike-singletrack-8-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Telouet",
+          "Stop 1"
+        ],
+        [
+          "Dadès",
+          "Stop 2"
+        ],
+        [
+          "Saghro",
+          "Stop 3"
+        ],
+        [
+          "Zagora",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        29,
+        43,
+        18,
+        81
+      ]
+    }
+  },
+  {
+    "slug": "high-atlas-e-bike-singletrack-8-day",
+    "name": "High Atlas E-Bike Singletrack",
+    "type": "E-MTB",
+    "level": "Intermediate",
+    "description": "Ride east from Amizmiz to Asni on five mountain stages with approximately 200 km of cycling.",
+    "km": 200,
+    "ascent": 4550,
+    "high": null,
+    "image": "ride0.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Arrival in Marrakech",
+        "text": "Settle into the medina and prepare for the transfer west.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Marrakech to Amizmiz",
+        "text": "Travel by road past Lake Lalla Takerkoust to the Amizmiz base. Use the afternoon to organise riding equipment.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Amizmiz to Toulkin",
+        "text": "Climb into the High Atlas for views towards Toubkal. Discuss the broad track and narrower descent options around Anamroux before continuing to Toulkin.",
+        "km": 45,
+        "ascent": 1200
+      },
+      {
+        "title": "Toulkin to Aït Zitoune",
+        "text": "Link flowing trails above the valley, pause around Imi n’Tala and descend through the villages towards Aït Zitoune.",
+        "km": 40,
+        "ascent": 650
+      },
+      {
+        "title": "Olive groves to Ouirgane",
+        "text": "Ride the rising tracks between olive trees and follow the foothills towards the Ouirgane area.",
+        "km": 40,
+        "ascent": 600
+      },
+      {
+        "title": "Azzaden to the Imlil valley",
+        "text": "Climb towards Tizian and choose the descent into Azzaden. Stop at Imi Oughlad before the transfer up towards Armed.",
+        "km": 40,
+        "ascent": 1300
+      },
+      {
+        "title": "Tamatert to Asni",
+        "text": "Descend to Imlil and climb the surfaced bends to the pass. Follow the Imenane valley past hillside villages towards Asni.",
+        "km": 35,
+        "ascent": 800
+      },
+      {
+        "title": "Departure",
+        "text": "Arrange the transfer from the final overnight stop to the airport.",
+        "km": 0,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-mountains-tnirte-electric-bike-8-day",
+      "luxury-atlas-mountains-e-bike-8-day",
+      "south-morocco-e-bike-adventure-8-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Amizmiz",
+          "Stop 1"
+        ],
+        [
+          "Toulkin",
+          "Stop 2"
+        ],
+        [
+          "Ouirgane",
+          "Stop 3"
+        ],
+        [
+          "Tamatert",
+          "2,279 m"
+        ]
+      ],
+      "heights": [
+        69,
+        30,
+        59,
+        16
+      ]
+    }
+  },
+  {
+    "slug": "agafay-desert-e-bike-marrakech-1-day",
+    "name": "Agafay Desert E-Bike Day from Marrakech",
+    "type": "E-MTB",
+    "level": "Beginner",
+    "description": "Ride from the lake through eucalyptus woodland and finish among the pale ridges of Agafay.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "view7.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Lake Lalla Takerkoust to Agafay",
+        "text": "Travel from Marrakech to the lake and check the bike fit. Follow woodland tracks through small ravines and pause near the villages for lunch. Cross the exposed ridges of Agafay before the return drive to Marrakech.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "asni-amizmiz-kik-e-bike-1-day",
+      "ouirgane-valley-e-bike-marrakech-1-day",
+      "imlil-ikkiss-electric-bike-day-1-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Takerkoust",
+          "Start"
+        ],
+        [
+          "Woodland",
+          "Stop 2"
+        ],
+        [
+          "Agafay",
+          "Finish"
+        ]
+      ],
+      "heights": [
+        74,
+        45,
+        59
+      ]
+    }
+  },
+  {
+    "slug": "asni-amizmiz-kik-e-bike-1-day",
+    "name": "Asni to Amizmiz by E-Bike via Kik",
+    "type": "E-MTB",
+    "level": "Beginner to intermediate",
+    "description": "Climb towards Tizi Ouadou, traverse Kik and ride down towards the Amizmiz reservoir.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride2.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Asni to the Amizmiz foothills",
+        "text": "Transfer from Marrakech to Asni and climb towards Tizi Ouadou. Pause for tea and continue across Kik, with a lunch break near the fields. Descend towards the reservoir and meet the return vehicle.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "agafay-desert-e-bike-marrakech-1-day",
+      "ouirgane-valley-e-bike-marrakech-1-day",
+      "imlil-ikkiss-electric-bike-day-1-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Asni",
+          "Start"
+        ],
+        [
+          "Tizi Ouadou",
+          "Stop 2"
+        ],
+        [
+          "Kik Plateau",
+          "Stop 3"
+        ],
+        [
+          "Amizmiz",
+          "Finish"
+        ]
+      ],
+      "heights": [
+        62,
+        32,
+        40,
+        73
+      ]
+    }
+  },
+  {
+    "slug": "ouirgane-valley-e-bike-marrakech-1-day",
+    "name": "Ouirgane Valley E-Bike Day",
+    "type": "E-MTB",
+    "level": "Beginner",
+    "description": "Explore the foothills of Ouirgane on a flexible valley ride with a picnic stop.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride3.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Ouirgane valley loop",
+        "text": "Travel from Marrakech to meet your guide in the valley. Set up the bike and practise changing assistance before riding into the foothills. Stop for a picnic overlooking the valley, then follow a suitable return trail to the vehicle.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "agafay-desert-e-bike-marrakech-1-day",
+      "asni-amizmiz-kik-e-bike-1-day",
+      "imlil-ikkiss-electric-bike-day-1-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Ouirgane",
+          "Start"
+        ],
+        [
+          "Valley trails",
+          "Stop 2"
+        ],
+        [
+          "Ouirgane",
+          "Finish"
+        ]
+      ],
+      "heights": [
+        64,
+        34,
+        64
+      ]
+    }
+  },
+  {
+    "slug": "imlil-ikkiss-electric-bike-day-1-day",
+    "name": "Imlil and Ikkiss Electric Bike Day from Marrakech",
+    "type": "E-MTB",
+    "level": "Beginner",
+    "description": "Cross Tizi n’Tamatert by E-MTB, visit Ikkiss for lunch and return to Imlil.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride0.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Imlil to Ikkiss and back",
+        "text": "Travel from Marrakech to the upper valley. Climb the bends to Tizi n’Tamatert, then follow village tracks towards Ikkiss. Pause for lunch before the return ride to Imlil and transfer back to Marrakech.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "agafay-desert-e-bike-marrakech-1-day",
+      "asni-amizmiz-kik-e-bike-1-day",
+      "ouirgane-valley-e-bike-marrakech-1-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Imlil",
+          "1,740 m"
+        ],
+        [
+          "Tamatert",
+          "2,279 m"
+        ],
+        [
+          "Ikkiss",
+          "Stop 3"
+        ],
+        [
+          "Imlil",
+          "1,740 m"
+        ]
+      ],
+      "heights": [
+        55,
+        16,
+        62,
+        55
+      ]
+    }
+  }
+]

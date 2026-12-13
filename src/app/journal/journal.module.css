@@ -1,0 +1,19 @@
+.story{max-width:850px;margin:24px 0;padding:clamp(18px,4vw,48px)}
+.story p,.intro p{font-size:18px;line-height:1.75;color:#354f46;margin:0 0 1em;max-width:72ch}
+.story h2{font-size:clamp(25px,3vw,34px);line-height:1.2;text-wrap:balance}
+.story a,.intro a,.back{color:#17533e;text-decoration:underline;text-decoration-color:#d39b20;text-underline-offset:4px;font-size:inherit}
+.story strong{color:#176749}
+.story summary{cursor:pointer;font-size:18px;line-height:1.45}
+.story details p{margin:14px 0}
+.intro{background:white}
+.back{display:block;margin:24px 0}
+.tools{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0}
+.tools input,.tools button{border:1px solid #bdd0c5;border-radius:24px;padding:11px 17px;background:white;color:#143d32;font:inherit}
+.tools input{width:min(100%,320px)}
+.tools button{cursor:pointer}
+.tools button[aria-pressed=true],.tools button:hover{color:white;background:#153d32}
+.read{margin-top:auto;color:#155842}
+.routes{padding:18px;background:#f2f6f2;border-radius:10px;margin:16px 0}
+.routes summary{cursor:pointer;font-weight:600}
+.routes li{padding:6px 0;line-height:1.6}
+.routes ol{padding-left:22px}

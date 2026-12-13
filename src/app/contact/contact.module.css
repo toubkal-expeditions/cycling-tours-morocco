@@ -1,0 +1,234 @@
+.page {
+  color: #11392f;
+  background: #fffefa;
+}
+.page h1,
+.page h2 {
+  font-family: Georgia, serif;
+  letter-spacing: -0.035em;
+  font-weight: 400;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+.page h2 {
+  font-size: clamp(33px, 3.5vw, 53px);
+  margin: 18px 0 28px;
+}
+.hero,
+.split,
+.bottom {
+  padding: clamp(52px, 6vw, 100px) max(7%, (100% - 1250px)/2);
+}
+.hero {
+  isolation: isolate;
+  position: relative;
+  background: #11392f;
+  color: white;
+}
+.hero img,
+.hero:before {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero:before {
+  content: "";
+  background: linear-gradient(90deg, #05291ff0, #05291f94 55%, #05291f28);
+  z-index: -1;
+}
+.hero h1 {
+  font-size: clamp(49px, 6vw, 94px);
+}
+.hero em {
+  color: #ffcb65;
+}
+.hero p {
+  max-width: 540px;
+  font-size: 19px;
+}
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr);
+  gap: 8%;
+  align-items: center;
+}
+.split address {
+  font: 19px/1.55 Arial;
+}
+.split address div {
+  padding: 21px 0;
+  border-top: 1px solid #d7e0d8;
+}
+.split small {
+  display: block;
+  font: bold 12px Arial;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: #90600e;
+  margin-bottom: 10px;
+}
+.split a {
+  font-size: clamp(16px, 1.55vw, 21px);
+  overflow-wrap: anywhere;
+}
+.split a:hover {
+  text-decoration: underline;
+}
+.split .chat {
+  display: block;
+  color: #116e4d;
+  font-size: 16px;
+  margin-top: 10px;
+}
+.page .form {
+  display: grid;
+  gap: 22px;
+  background: #f2f5ee;
+  border-radius: 22px;
+  border: 1px solid #dde6da;
+  padding: clamp(22px, 3.5vw, 54px);
+  margin: 0;
+  min-width: 0;
+}
+.form h2 {
+  margin: 0;
+  font-size: 36px;
+}
+.form label {
+  font: bold 16px Arial;
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+.form input,
+.form textarea {
+  width: 100%;
+  min-width: 0;
+  border-radius: 9px;
+  padding: 14px;
+  font: 16px/1.5 Arial;
+  border: 1px solid #cddbcf;
+  color: #17382e;
+  background: white;
+}
+.actions,
+.bottom {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.actions button {
+  padding: 15px 18px;
+  border-radius: 9px;
+  background: #116e4d;
+  color: white;
+}
+.actions button + button {
+  background: #f8b632;
+  color: #14372b;
+}
+.actions button:hover {
+  filter: brightness(0.94);
+}
+.form p {
+  font-size: 15px;
+  color: #44594f;
+  margin: 0;
+}
+.bottom {
+  background: #10392f;
+  color: white;
+  justify-content: space-between;
+  gap: 24px;
+}
+.bottom h2 {
+  margin-bottom: 12px;
+}
+@media (max-width: 850px) {
+  .split {
+    grid-template-columns: 100%;
+    gap: 22px;
+  }
+  .hero,
+  .split,
+  .bottom {
+    padding-inline: 6%;
+  }
+  .hero:before {
+    background: #082619a6;
+  }
+}
+@media (max-width: 520px) {
+  .actions {
+    display: grid;
+  }
+  .form h2 {
+    font-size: 30px;
+  }
+  .page .form {
+    padding: 18px;
+  }
+  .split address {
+    font-size: 17px;
+  }
+}
+.split {
+  align-items: start;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.3fr);
+  gap: 5%;
+}
+.form fieldset {
+  min-width: 0;
+  border: 0;
+  border-top: 1px solid #cad7c9;
+  margin: 0;
+  padding: 18px 0 0;
+}
+.form legend {
+  color: #116047;
+  font: bold 18px Arial;
+  padding-right: 14px;
+}
+.fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.form select,
+.fields input {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  height: 50px;
+  border-radius: 9px;
+  padding: 10px;
+  font: 16px Arial;
+  border: 1px solid #cddbcf;
+  color: #17382e;
+  background: white;
+}
+.form :is(select, input, textarea, button):focus-visible {
+  outline: 3px solid #98620c;
+  outline-offset: 2px;
+}
+@media (min-width: 851px) {
+  .split > div {
+    position: sticky;
+    top: 115px;
+  }
+}
+@media (max-width: 850px) {
+  .split {
+    grid-template-columns: 100%;
+    gap: 32px;
+  }
+}
+@media (max-width: 600px) {
+  .fields {
+    grid-template-columns: 100%;
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="104" viewBox="0 0 104 104"><title>Cycling Tours Morocco</title><path fill="#103e32" d="M4 96V46Q4 19 50 2Q96 19 96 46V96Q50 106 4 96Z"/>
+ <circle cx="62" cy="29" r="10" fill="#ffbc38"/>
+ <path d="M14 51L37 24 55 46 68 36 86 51" fill="none" stroke="#103e32" stroke-width="11"/>
+ <path d="M14 51L37 24 55 46 68 36 86 51" fill="none" stroke="#fffdf4" stroke-width="5.6" stroke-linejoin="round"/>
+ <g fill="none" stroke="#fffdf4" stroke-width="5"><circle cx="28" cy="74" r="14"/><circle cx="72" cy="74" r="14"/></g>
+ <path d="M28 74L40 56H65L49 74H28M49 74L38 50H33H44M72 74L62 47H72" stroke="#fffdf4" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle cx="49" cy="74" r="5" fill="#ffbc38"/></svg>

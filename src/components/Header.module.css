@@ -1,0 +1,63 @@
+header.bar{position:sticky;top:0;z-index:100;height:84px;padding:0 max(4vw,calc((100vw - 1500px)/2));gap:18px;color:#123b30;background:#fffefa;border-bottom:1px solid #173e301a;box-shadow:0 4px 22px #102c2209}
+.bar :focus-visible{outline:3px solid #be7705;outline-offset:2px}
+.brand,.plan,.group,.link,.chevron,.toggle,.feature span{display:flex;align-items:center}
+.brand{gap:11px;white-space:nowrap}
+.brand span{font: bold 31px/.96 Georgia,serif;letter-spacing:-1.4px}
+.brand small,.label{display:block;text-transform:uppercase;color:#946214;font:700 10px/1.3 Arial;letter-spacing:2.45px}
+.brand small{margin-bottom:2px;letter-spacing:2.05px}
+.bar .nav{height:100%;display:flex;gap:clamp(17px,2.1vw,38px)}
+.group,.link{height:100%}
+.link{position:relative;white-space:nowrap;font-size:15px}
+.link:after{content:"";position:absolute;bottom:21px;left:0;right:0;height:2px;background:#e6a226;transform:scaleX(0);transform-origin:left;transition:transform .2s}
+.link[data-current=true]:after,.link:hover:after{transform:scaleX(1)}
+.chevron{justify-content:center;width:24px;height:44px}
+.chevron[aria-expanded=true] svg{transform:rotate(180deg)}
+.plan{border-radius:40px;padding:0 21px;background:#f7b733;height:46px;gap:16px;white-space:nowrap;transition:background .2s}
+.plan:hover{background:#ffcb62}
+.toggle{display:none}
+.panel:not([hidden]){display:grid}
+.panel{position:absolute;top:100%;left:50%;transform:translateX(-50%);width:min(780px,94vw);padding:26px;grid-template-columns:1.65fr 1fr;gap:28px;background:#fffefa;border-radius:0 0 18px 18px;border-top:1px solid #183e3020;box-shadow:0 20px 42px #092b2330;max-height:calc(100dvh - 90px);overflow:auto}
+.label{margin:4px 10px 14px}
+.places,.rides{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.panel a:not(.feature){padding:13px 10px;border-radius:9px;font-size:16px}
+.panel a:not(.feature):hover,.bar a[aria-current=page]:not(.plan){color:#153d31;background:transparent}
+.panel a:not(.feature):hover,.panel a[aria-current=page]:not(.feature){background:#edf2ec}
+.rides small{display:block;font:14px/1.45 Arial;color:#50645c;margin-top:5px}
+.feature{position:relative;isolation:isolate;overflow:hidden;border-radius:12px;background:#123b30;display:flex;align-items:flex-end;min-height:185px}
+.feature img,.feature:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.feature:after{content:"";background:linear-gradient(transparent 25%,#06291fef);z-index:-1}
+.feature span{width:100%;color:white;justify-content:space-between;padding:20px;font:21px Georgia}
+.feature svg{color:#ffc356}
+@media(min-width:1021px) and (max-width:1140px){header.bar{padding:0 2%}.bar .nav{gap:16px}.link{font-size:14px}}
+@media(max-width:1150px){
+header.bar{height:72px;gap:12px;padding:0 4%}
+.toggle{display:flex;order:4;width:42px;height:44px;justify-content:center}
+.plan{margin-left:auto;height:41px;padding:0 16px;font-size:14px;gap:9px}
+.bar .nav{display:none;position:absolute;top:100%;left:0;width:100%;height:auto;max-height:calc(100dvh - 72px);overflow:auto;overscroll-behavior:contain;padding:8px 5% 22px;background:#fffefa;box-shadow:0 18px 28px #153d3125;border-top:1px solid #153d311a}
+.bar .nav[data-open=true]{display:block}
+.link,.group{height:auto}
+.link{min-height:52px;flex:1;font-size:17px}
+.group,.nav>.link{border-bottom:1px solid #123b301c}
+.link:after{display:none}
+.bar .link[data-current=true]{color:#925805!important}
+.group{flex-wrap:wrap}
+.chevron{width:48px;height:48px}
+.panel{position:static;transform:none;width:100%;grid-template-columns:1fr;padding:4px 0 14px;gap:8px;border:0;box-shadow:none;max-height:none}
+.label{display:none}
+.places,.rides{gap:0}
+.panel a:not(.feature){font-size:15px;padding:14px 6px}
+.feature{min-height:68px}
+.feature:after{background:#082f25ad}
+.feature span{font-size:18px}
+}
+@media(max-width:520px){
+header.bar{gap:6px;padding:0 3%}
+.brand{gap:6px}.brand img{width:35px;height:35px}.brand span{font-size:23px}.brand small{font-size:8px;letter-spacing:1.3px}
+.plan{font-size:13px;padding:0 12px;gap:6px}
+.toggle{width:36px}
+}
+@media(max-width:360px){.plan svg{display:none}.plan{padding:0 8px}.rides,.places{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.link:after,.plan{transition:none}}
+
+.bar .brand img{width:clamp(170px,15vw,212px);height:auto;display:block}
+@media(max-width:520px){.bar .brand img{width:clamp(119px,40vw,174px)}}

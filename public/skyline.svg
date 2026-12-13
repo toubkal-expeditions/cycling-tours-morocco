@@ -1,0 +1,13 @@
+<svg viewBox="0 0 1500 170" xmlns="http://www.w3.org/2000/svg">
+<path fill="#d2ded9" d="M0 130L94 99 135 110 245 65 325 93 368 76 458 107 548 50 614 73 682 26 759 77 830 55 966 86 1095 37 1202 84 1298 61 1410 95 1500 61V170H0Z"/>
+<path fill="#91a99f" d="M0 151Q200 120 310 132T640 120T990 133Q1250 62 1500 121V170H0Z"/>
+<g fill="#14372b"><path d="M0 154L1500 145V170H0Z"/>
+<g id="tower"><path d="M0 150V99H4V105H9V99H13V105H18V99H22V105H27V99H31V150Z"/><path fill="#235041" d="M12 121Q16 112 20 121V131H12Z"/></g>
+<g id="palm" stroke="#14372b" stroke-width="4" fill="none" stroke-linecap="round"><path d="M0 155Q-2 113-10 104Q-26 96-40 113M-10 104Q-23 84-34 93M-10 104Q-9 82 0 82M-10 104Q7 84 22 99M-10 104Q15 99 21 118M-10 104Q-31 109-30 125M-10 104Q1 107 9 127"/></g>
+<use href="#palm" x="110"/><use href="#palm" x="715"/><use href="#palm" x="1320"/><use href="#palm" transform="translate(1430 28) scale(.8)"/>
+<path d="M171 158V130H246V137H326V158M751 156V127H849V113H946V124H1080V118H1160V132H1260V154Z"/>
+<use href="#tower" x="209"/><use href="#tower" x="817"/><use href="#tower" x="1103"/>
+<path d="M991 130V65H995V57H1002Q1008 41 1015 57H1022V65H1026V130Z"/><path stroke="#14372b" stroke-width="3" d="M1008 57V26"/><circle cx="1008" cy="39" r="5"/><circle cx="1008" cy="29" r="3"/>
+<path id="window" d="M0 0V-12Q5-22 10-12V0Z" fill="#235041"/>
+<use href="#window" x="1003" y="90"/><use href="#window" x="1003" y="119"/><use href="#window" x="964" y="151"/><use href="#window" x="984" y="151"/><use href="#window" x="1004" y="151"/><use href="#window" x="1024" y="151"/><use href="#window" x="1044" y="151"/>
+</g></svg>

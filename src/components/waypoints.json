@@ -1,0 +1,484 @@
+{
+  "imlil-and-tizi-ntamatert-1-day": [
+    [
+      "Imlil",
+      "1,740 m"
+    ],
+    [
+      "Tizi n’Tamatert",
+      "2,279 m"
+    ],
+    [
+      "Imi Oughlad",
+      "1,550 m"
+    ],
+    [
+      "Asni",
+      "1,150 m"
+    ]
+  ],
+  "kik-plateau-to-ouirgane-1-day": [
+    [
+      "Kik Plateau",
+      "Start"
+    ],
+    [
+      "Plateau tracks",
+      "Crossing"
+    ],
+    [
+      "Ouirgane",
+      "Descent"
+    ]
+  ],
+  "agafay-and-lake-lalla-takerkoust-by-e-bike-1-day": [
+    [
+      "Agafay",
+      "Start"
+    ],
+    [
+      "Desert ridges",
+      "Rolling tracks"
+    ],
+    [
+      "Lalla Takerkoust",
+      "Lake"
+    ]
+  ],
+  "tizi-nmzik-and-azzaden-enduro-1-day": [
+    [
+      "Imlil",
+      "1,740 m"
+    ],
+    [
+      "Tizi n’Mzik",
+      "Pass"
+    ],
+    [
+      "Azzaden",
+      "Descent"
+    ]
+  ],
+  "oukaimeden-to-ourika-1-day": [
+    [
+      "Oukaïmeden",
+      "Plateau"
+    ],
+    [
+      "Ourika Valley",
+      "Descent"
+    ],
+    [
+      "Ourika River",
+      "Valley floor"
+    ]
+  ],
+  "asni-family-valley-ride-1-day": [
+    [
+      "Asni",
+      "1,150 m"
+    ],
+    [
+      "Orchards",
+      "Valley tracks"
+    ],
+    [
+      "Village lanes",
+      "Return"
+    ]
+  ],
+  "tafraoute-painted-rocks-1-day": [
+    [
+      "Tafraoute",
+      "Start"
+    ],
+    [
+      "Painted Rocks",
+      "Outward ride"
+    ],
+    [
+      "Granite hills",
+      "Return"
+    ]
+  ],
+  "toubkal-e-mtb-from-marrakech-1-day": [
+    [
+      "Marrakech",
+      "Transfer"
+    ],
+    [
+      "Imlil",
+      "1,740 m"
+    ],
+    [
+      "Tizi n’Tamatert",
+      "2,279 m"
+    ]
+  ],
+  "toubkal-trails-via-imlil-and-azzaden-3-day": [
+    [
+      "Tidli forest",
+      "Day 1"
+    ],
+    [
+      "Mzik pass",
+      "Day 2"
+    ],
+    [
+      "Nfiss Valley",
+      "Day 3"
+    ]
+  ],
+  "atlas-e-bike-journey-4-day": [
+    [
+      "Imlil",
+      "1,740 m"
+    ],
+    [
+      "Tizi n’Tamatert",
+      "2,279 m"
+    ],
+    [
+      "Kik Plateau",
+      "Day 3"
+    ],
+    [
+      "Agafay",
+      "Day 4"
+    ]
+  ],
+  "essaouira-argan-forest-and-atlantic-coast-4-day": [
+    [
+      "Cap Sim",
+      "Day 1"
+    ],
+    [
+      "Argan forest",
+      "Day 2"
+    ],
+    [
+      "Sidi Kaouki",
+      "Day 3"
+    ],
+    [
+      "Jbel Hadid",
+      "Day 4"
+    ]
+  ],
+  "high-atlas-singletrack-5-day": [
+    [
+      "Imlil",
+      "1,740 m"
+    ],
+    [
+      "Tizi n’Tamatert",
+      "2,279 m"
+    ],
+    [
+      "Azzaden",
+      "Day 3"
+    ],
+    [
+      "Kik Plateau",
+      "Day 5"
+    ]
+  ],
+  "middle-atlas-cedar-forests-5-day": [
+    [
+      "Ifrane",
+      "Day 1"
+    ],
+    [
+      "Azrou",
+      "Day 3"
+    ],
+    [
+      "Aguelmame Azigza",
+      "Day 4"
+    ],
+    [
+      "Oum Er-Rbia",
+      "Day 5"
+    ]
+  ],
+  "tizi-ntest-gravel-crossing-5-day": [
+    [
+      "Agafay",
+      "Day 1"
+    ],
+    [
+      "Kik Plateau",
+      "Day 2"
+    ],
+    [
+      "Tizi n’Test",
+      "2,092 m"
+    ],
+    [
+      "Taroudant",
+      "Day 5"
+    ]
+  ],
+  "ait-bouguemez-happy-valley-6-day": [
+    [
+      "Imi n’Ifri",
+      "Day 1"
+    ],
+    [
+      "Aït Bouli",
+      "Day 3"
+    ],
+    [
+      "Cathedral Rock",
+      "Day 5"
+    ],
+    [
+      "Bin el Ouidane",
+      "Day 6"
+    ]
+  ],
+  "atlas-enduro-week-7-day": [
+    [
+      "Ourika",
+      "Day 2"
+    ],
+    [
+      "Tizi n’Tamatert",
+      "2,279 m"
+    ],
+    [
+      "Ouirgane",
+      "Day 6"
+    ],
+    [
+      "Kik Plateau",
+      "Day 7"
+    ]
+  ],
+  "anti-atlas-from-tafraoute-to-ait-mansour-7-day": [
+    [
+      "Agadir",
+      "Day 1"
+    ],
+    [
+      "Ammeln Valley",
+      "Day 3"
+    ],
+    [
+      "Aït Mansour",
+      "Day 4"
+    ],
+    [
+      "Agadir",
+      "Day 7"
+    ]
+  ],
+  "grand-atlas-traverse-to-ait-ben-haddou-8-day": [
+    [
+      "Marrakech",
+      "Day 1"
+    ],
+    [
+      "Tacheddirt",
+      "Day 3"
+    ],
+    [
+      "Aït Ben Haddou",
+      "Day 6"
+    ],
+    [
+      "Skoura",
+      "Day 7"
+    ]
+  ],
+  "jebel-saghro-and-dades-gorge-8-day": [
+    [
+      "Skoura",
+      "Day 2"
+    ],
+    [
+      "Dadès Gorge",
+      "Day 4"
+    ],
+    [
+      "Jebel Saghro",
+      "Day 6"
+    ],
+    [
+      "Drâa Valley",
+      "Day 7"
+    ]
+  ],
+  "atlas-to-sahara-expedition-10-day": [
+    [
+      "Imlil",
+      "1,740 m"
+    ],
+    [
+      "Fint oasis",
+      "Day 4"
+    ],
+    [
+      "Tazazert pass",
+      "Day 7"
+    ],
+    [
+      "Erg Chebbi",
+      "Day 9"
+    ]
+  ],
+  "tizi-ntest-road-climb-1-day": [
+    [
+      "Ouirgane",
+      "Start"
+    ],
+    [
+      "Tinmel",
+      "Approach"
+    ],
+    [
+      "Tizi n’Test",
+      "2,092 m"
+    ]
+  ],
+  "dades-gorge-road-ride-1-day": [
+    [
+      "Boumalne",
+      "Start"
+    ],
+    [
+      "Tissadrine",
+      "Bends"
+    ],
+    [
+      "Msemrir",
+      "Turnaround"
+    ],
+    [
+      "Boumalne",
+      "Return"
+    ]
+  ],
+  "around-toubkal-by-road-bike-6-day": [
+    [
+      "Marrakech",
+      "Day 1"
+    ],
+    [
+      "Tizi n’Tichka",
+      "2,260 m"
+    ],
+    [
+      "Tizi n’Test",
+      "2,092 m"
+    ],
+    [
+      "Marrakech",
+      "Day 6"
+    ]
+  ],
+  "marrakech-and-atlas-road-cycling-3-day": [
+    [
+      "Asni",
+      "1,150 m"
+    ],
+    [
+      "Ourika",
+      "Day 2"
+    ],
+    [
+      "Oukaïmeden",
+      "2,600 m"
+    ]
+  ],
+  "casablanca-to-safi-by-road-bike-4-day": [
+    [
+      "Casablanca",
+      "Start"
+    ],
+    [
+      "El Jadida",
+      "Day 1"
+    ],
+    [
+      "Oualidia",
+      "Day 2"
+    ],
+    [
+      "Safi",
+      "Day 4"
+    ]
+  ],
+  "imperial-cities-road-cycling-4-day": [
+    [
+      "Casablanca",
+      "Start"
+    ],
+    [
+      "Rabat",
+      "Day 1"
+    ],
+    [
+      "Meknes",
+      "Day 2"
+    ],
+    [
+      "Fes",
+      "Day 4"
+    ]
+  ],
+  "atlas-marrakech-road-cycling-2-day": [
+    [
+      "Ourika",
+      "Day 1"
+    ],
+    [
+      "Tizi n’Tadmamt",
+      "1,813 m"
+    ],
+    [
+      "Asni",
+      "1,150 m"
+    ],
+    [
+      "Kik Plateau",
+      "Day 2"
+    ]
+  ],
+  "atlas-mountains-road-cycling-4-day": [
+    [
+      "Oukaïmeden",
+      "2,600 m"
+    ],
+    [
+      "Asni",
+      "1,150 m"
+    ],
+    [
+      "Tizi n’Test",
+      "2,092 m"
+    ],
+    [
+      "Kik Plateau",
+      "Day 4"
+    ]
+  ],
+  "atlas-mountains-to-atlantic-coast-road-cycling-9-day": [
+    [
+      "Asni",
+      "Day 2"
+    ],
+    [
+      "Tizi n’Test",
+      "2,092 m"
+    ],
+    [
+      "Tafraoute",
+      "Day 4"
+    ],
+    [
+      "Essaouira",
+      "Day 7"
+    ]
+  ]
+}

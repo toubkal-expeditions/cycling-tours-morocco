@@ -1,0 +1,87 @@
+.guide,
+.faq {
+  background: white;
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.55fr);
+  gap: 6%;
+  align-items: start;
+}
+.guide h2,
+.faq h2 {
+  font-size: clamp(34px, 3.6vw, 54px);
+  line-height: 1.08;
+  text-wrap: balance;
+  margin-bottom: 0;
+}
+.guide p,
+.faq p {
+  font-size: 18px;
+  line-height: 1.72;
+  color: #40544d;
+  max-width: 72ch;
+}
+.guide p + p {
+  margin-top: 18px;
+}
+.guide a,
+.faq a {
+  font-size: inherit;
+  color: #17533e;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: #dfa328;
+}
+.faq {
+  background: #f1f5f2;
+}
+.faq details {
+  border-color: #cfdbd3;
+}
+.faq details:first-child {
+  border-top: 1px solid #cfdbd3;
+}
+.faq summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  font-size: 19px;
+  line-height: 1.4;
+  list-style: none;
+}
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+.faq summary::after {
+  content: "+";
+  font: 26px Arial;
+  color: #176749;
+}
+.faq details[open] summary::after {
+  content: "−";
+}
+.faq summary:hover,
+.faq details[open] summary {
+  color: #176749;
+}
+@media (max-width: 900px) {
+  .guide,
+  .faq {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .guide p,
+  .faq p {
+    font-size: 17px;
+  }
+  .faq summary {
+    font-size: 18px;
+  }
+}
+
+.guide h3 {
+  margin: 1.4em 0 .45em;
+  font-size: clamp(21px, 2vw, 26px);
+  line-height: 1.25;
+  color: #153d32;
+}

@@ -1,0 +1,1644 @@
+[
+  {
+    "slug": "atlas-mountains-mtb-2-day",
+    "name": "Atlas Mountains MTB Escape",
+    "type": "MTB",
+    "level": "Beginner",
+    "description": "Follow the Imlil valley to Imi Oughlad and cross into Azzaden for a descent towards Ouirgane.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride3.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Imlil to Imi Oughlad",
+        "text": "Travel from Marrakech to Imlil. Follow the valley between cultivated slopes, taking time to get comfortable on loose ground before reaching the overnight stop in Imi Oughlad.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Across Azzaden to Ouirgane",
+        "text": "Climb the winding dirt track above the village. The trail narrows on the far side of the ridge, passing hillside settlements as you work down towards Ouirgane. Walk any rough steps before the return transfer.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "marrakech-atlas-mtb-4-day",
+      "atlas-marrakech-mountain-bike-5-day",
+      "deluxe-atlas-mountains-mtb-7-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Imlil",
+          "1,740 m"
+        ],
+        [
+          "Imi Oughlad",
+          "Stop 2"
+        ],
+        [
+          "Azzaden",
+          "Stop 3"
+        ],
+        [
+          "Ouirgane",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        45,
+        63,
+        27,
+        76
+      ]
+    }
+  },
+  {
+    "slug": "atlas-morocco-cycling-adventure-3-day",
+    "name": "Atlas Morocco Cycling Adventure",
+    "type": "MTB",
+    "level": "Intermediate",
+    "description": "Link the villages of Azzaden with the shores of Ouirgane and the singletrack above Amizmiz.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride0.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Imlil to Azzaden",
+        "text": "Descend the Imlil valley to Imi Oughlad, then switch to a climbing track. Pause on the ridge to pick out the terraces across Azzaden before descending to the village.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Azzaden through Ouirgane",
+        "text": "Follow the hillside path between settlements. Short uphill sections interrupt the descent to the reservoir. Beyond the dam, pick up the trail towards the Amizmiz foothills.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Amizmiz trails",
+        "text": "Climb into the folds above the valley and follow a succession of winding tracks back towards Amizmiz. Meet the vehicle for Marrakech after the final descent.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-mountains-bike-adventure-4-day",
+      "saghro-mtb-challenge-7-day",
+      "atlas-mountains-bike-adventure-week-7-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Imlil",
+          "Stop 1"
+        ],
+        [
+          "Azzaden",
+          "Stop 2"
+        ],
+        [
+          "Ouirgane",
+          "Stop 3"
+        ],
+        [
+          "Amizmiz",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        39,
+        24,
+        66,
+        72
+      ]
+    }
+  },
+  {
+    "slug": "atlas-mountains-enduro-3-day",
+    "name": "Atlas Mountains Enduro MTB",
+    "type": "MTB",
+    "level": "Advanced",
+    "description": "Spend two nights in Ouirgane and ride steep approaches, natural descents and the open tracks of Kik.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride1.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Asni to Ouirgane",
+        "text": "After bike setup in Marrakech, travel towards Asni. Climb from Tamadout to reach the first technical descent, then follow the easier ground past salt workings into Ouirgane.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "High trails above Ouirgane",
+        "text": "An uphill vehicle transfer brings you to a steep doubletrack approach. Save some energy for the uneven downhill sections and the return to the lake basin.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Kik Plateau finale",
+        "text": "Transfer to Moulay Brahim and begin on the open plateau. Link the rough dirt tracks across the ridge before the drive to Marrakech.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-mountain-biking-trails-3-day",
+      "imlil-enduro-day-marrakech-1-day",
+      "atlas-enduro-trail-adventure-8-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Asni",
+          "Stop 1"
+        ],
+        [
+          "Ouirgane",
+          "Stop 2"
+        ],
+        [
+          "Kik Plateau",
+          "Stop 3"
+        ]
+      ],
+      "heights": [
+        46,
+        76,
+        35
+      ]
+    }
+  },
+  {
+    "slug": "atlas-mountain-biking-trails-3-day",
+    "name": "Atlas Mountain Trails from Ouirgane",
+    "type": "MTB",
+    "level": "Advanced",
+    "description": "Explore the wooded slopes above Ouirgane from a village base, finishing on the Kik Plateau.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "atlas.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Tamadout and the salt workings",
+        "text": "Travel via Asni to the start of the afternoon ride. A gradual ascent leads to narrower trails. The ground opens out near the salt workings and the lake comes into view below.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Ouirgane backcountry",
+        "text": "Use a transfer to gain height before the first sustained climb. Follow tracks through upland pasture and descend towards the same overnight base, with time to compare the two sides of the valley.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Moulay Brahim to Kik",
+        "text": "Start above the valley and cross the limestone plateau. Look back towards the peaks before leaving the tracks for the transfer to Marrakech.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-mountains-enduro-3-day",
+      "imlil-enduro-day-marrakech-1-day",
+      "atlas-enduro-trail-adventure-8-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Tamadout",
+          "Stop 1"
+        ],
+        [
+          "Ouirgane",
+          "Stop 2"
+        ],
+        [
+          "Kik Plateau",
+          "Stop 3"
+        ]
+      ],
+      "heights": [
+        44,
+        75,
+        34
+      ]
+    }
+  },
+  {
+    "slug": "marrakech-atlas-mtb-4-day",
+    "name": "Marrakech and Atlas Mountains by MTB",
+    "type": "MTB",
+    "level": "Beginner",
+    "description": "Break the journey from Imlil to Amizmiz into four days with overnight stops in the Atlas valleys.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride2.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Imlil to Imi Oughlad",
+        "text": "Start among the walnut terraces after travelling from Marrakech. Follow the valley down to Imi Oughlad and get used to the mix of compact earth and loose stones.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imi Oughlad to Id Aissa",
+        "text": "Climb the zigzag track to the ridge overlooking Azzaden. Take the descent at a comfortable pace and finish among the terraced fields of Id Aissa.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Id Aissa to Ouirgane",
+        "text": "Ride between hillside villages and follow the widening valley towards Ouirgane. The change from steep terraces to woodland marks the approach to the reservoir.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Ouirgane to Amizmiz",
+        "text": "Cross the foothills westwards on village tracks. Regroup above the plain before finishing near Amizmiz and transferring back to Marrakech.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-marrakech-mountain-bike-5-day",
+      "atlas-mountains-mtb-2-day",
+      "deluxe-atlas-mountains-mtb-7-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Imlil",
+          "Stop 1"
+        ],
+        [
+          "Id Aissa",
+          "Stop 2"
+        ],
+        [
+          "Ouirgane",
+          "Stop 3"
+        ],
+        [
+          "Amizmiz",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        38,
+        28,
+        68,
+        75
+      ]
+    }
+  },
+  {
+    "slug": "luxury-atlas-morocco-mtb-4-day",
+    "name": "Luxury Atlas Morocco Cycling Escape",
+    "type": "MTB",
+    "level": "Beginner to intermediate",
+    "description": "Combine valley rides and comfortable stays with a crossing from the Kik Plateau to Lake Lalla Takerkoust.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "view7.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Marrakech to Ouirgane",
+        "text": "Transfer into the foothills for a first ride on village tracks. Return to your accommodation in Ouirgane with time to unwind before dinner.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imlil and Asni",
+        "text": "Travel up towards Toubkal and ride down through the Imlil valley towards Asni. Discuss an extension at lunch or spend the afternoon at the hotel.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Kik Plateau to the lake",
+        "text": "Leave the Ouirgane basin and cross the rolling plateau. The water of Lalla Takerkoust appears below the ridge before the descent towards the lakeside stay.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Lake Takerkoust to Marrakech",
+        "text": "Ride out from the lake towards the plain. Arrange the final transfer around your plans for the afternoon in Marrakech.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-mountains-mtb-adventure-8-day",
+      "marrakech-atlas-mtb-4-day",
+      "atlas-mountains-bike-adventure-4-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Ouirgane",
+          "Stop 1"
+        ],
+        [
+          "Imlil",
+          "Stop 2"
+        ],
+        [
+          "Kik Plateau",
+          "Stop 3"
+        ],
+        [
+          "Takerkoust",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        62,
+        22,
+        44,
+        83
+      ]
+    }
+  },
+  {
+    "slug": "atlas-marrakech-mountain-bike-5-day",
+    "name": "Atlas Marrakech Mountain Bike Tour",
+    "type": "MTB",
+    "level": "Beginner",
+    "description": "Spend three riding days between Amizmiz, Imlil and Ourika with arrival and departure in Marrakech.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride0.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Arrival in Marrakech",
+        "text": "Settle into the city and check bike fit before the first mountain transfer.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Amizmiz to the Kik Plateau",
+        "text": "Begin near Amizmiz and follow open terrain towards Kik. The short rises between villages make this a useful introduction to the foothills.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imlil to Asni",
+        "text": "Start below Toubkal and take the climbing section steadily. Look across the cultivated slopes before the descent towards Asni.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Asni to Ourika",
+        "text": "Warm up in the valley before climbing across the hillside. The route drops into Ourika for the last stretch of riding and a transfer back to Marrakech.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Departure from Marrakech",
+        "text": "Pack your cycling equipment and arrange the airport connection for your flight.",
+        "km": 0,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "marrakech-atlas-mtb-4-day",
+      "deluxe-atlas-mountains-mtb-7-day",
+      "atlas-mountains-mtb-2-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Amizmiz",
+          "Stop 1"
+        ],
+        [
+          "Kik Plateau",
+          "Stop 2"
+        ],
+        [
+          "Imlil",
+          "Stop 3"
+        ],
+        [
+          "Ourika",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        72,
+        46,
+        21,
+        67
+      ]
+    }
+  },
+  {
+    "slug": "deluxe-atlas-mountains-mtb-7-day",
+    "name": "Deluxe Atlas Mountains Biking",
+    "type": "MTB",
+    "level": "Beginner",
+    "description": "Ride through Ourika, loop into Imenane and finish among the olive groves of Amizmiz.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride3.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Marrakech arrival",
+        "text": "Arrive in the medina and prepare for five days in the foothills.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Ourika to Imlil",
+        "text": "Start near the river and head towards Asni. Continue up the valley towards the mountain base in Imlil.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imenane loop",
+        "text": "Follow the bends of the Tamatert climb and explore the far side of the ridge before returning to Imlil for another night.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Azzaden to Ouirgane",
+        "text": "Cross towards Tinzert and follow the changing vegetation from the upper valley to the Ouirgane basin.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Ouirgane to Amizmiz",
+        "text": "Climb past olive groves towards Tizi Ouzla and descend into the Amizmiz area.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Amizmiz to Marrakech",
+        "text": "Enjoy a final morning among the orchards and farms before travelling to the city.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Airport departure",
+        "text": "Leave time for bike luggage and the transfer from your accommodation.",
+        "km": 0,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-marrakech-mountain-bike-5-day",
+      "marrakech-atlas-mtb-4-day",
+      "atlas-mountains-mtb-2-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Ourika",
+          "Stop 1"
+        ],
+        [
+          "Imlil",
+          "Stop 2"
+        ],
+        [
+          "Ouirgane",
+          "Stop 3"
+        ],
+        [
+          "Amizmiz",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        70,
+        22,
+        65,
+        77
+      ]
+    }
+  },
+  {
+    "slug": "saghro-mtb-challenge-7-day",
+    "name": "Saghro Mountain Bike Challenge",
+    "type": "MTB",
+    "level": "Intermediate",
+    "description": "Cross the rocky Saghro massif between Dadès and N’Kob before following the Drâa oases.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "view6.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Marrakech arrival",
+        "text": "Meet in Marrakech and review the southern transfers and the long crossing ahead.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Towards Aït Ben Haddou",
+        "text": "Travel over the Atlas towards the earthen settlements of the south. Explore the approach to Aït Ben Haddou and allow time for a walk through the ksar.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "From the ksar to Dadès",
+        "text": "Follow the direction of the Taslmante Valley and Boutaghrar. Cultivated plots and red rock mark the approach to Dadès.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Across Saghro to N’Kob",
+        "text": "Ride through exposed volcanic terrain. The track rises between dark ridges before a long descent towards the oasis town of N’Kob.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "N’Kob to Agdz",
+        "text": "Leave the stony plain and follow the changing line of palm groves towards Agdz.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Drâa Valley and Ouarzazate",
+        "text": "Ride the last oasis tracks, then travel via Ouarzazate towards Marrakech for the final night.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Marrakech departure",
+        "text": "Arrange your airport pickup around your flight and bike luggage.",
+        "km": 0,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-mountains-bike-adventure-week-7-day",
+      "atlas-mountains-luxury-cycling-9-day",
+      "atlas-mountains-to-atlantic-mtb-9-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Aït Ben Haddou",
+          "Stop 1"
+        ],
+        [
+          "Dadès",
+          "Stop 2"
+        ],
+        [
+          "Saghro",
+          "Stop 3"
+        ],
+        [
+          "Agdz",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        65,
+        43,
+        19,
+        80
+      ]
+    }
+  },
+  {
+    "slug": "atlas-enduro-trail-adventure-8-day",
+    "name": "Atlas Mountains Enduro Trail Adventure",
+    "type": "MTB",
+    "level": "Advanced",
+    "description": "Start high above Imlil, cross Tizi n’Mzik on foot and follow technical trails towards Ijoukak.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride1.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Marrakech arrival",
+        "text": "Set up the bikes and review the high mountain crossings before the week begins.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Oukaïmeden to Imlil",
+        "text": "Transfer to the ski area, climb towards Tizi Addi and descend the high trails into the Imlil valley.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imlil to Id Aissa",
+        "text": "Walk up to Tizi n’Mzik while the bikes are transported over the pass. Remount for the rocky descent into Azzaden.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Ouirgane to Amizmiz",
+        "text": "Link hillside tracks and the reservoir crossing before picking up the next section of flowing singletrack.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Amizmiz to Aït Hamed",
+        "text": "Climb into the hills above Amizmiz. The trail follows the ridges before dropping towards the overnight stop at Aït Hamed.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Aït Hamed to Ijoukak",
+        "text": "Tackle the mountain paths heading towards the Nfis valley. Allow time for the rougher traverses before reaching Ijoukak.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Ijoukak to Marrakech",
+        "text": "Return through Ouirgane for a final ride in the foothills and transfer to the city.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Marrakech departure",
+        "text": "Pack the bikes and allow time for your airport connection.",
+        "km": 0,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "epic-morocco-atlas-singletrack-8-day",
+      "morocco-singletrail-imlil-ijoukak-8-day",
+      "atlas-mountains-enduro-3-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Oukaïmeden",
+          "Stop 1"
+        ],
+        [
+          "Imlil",
+          "Stop 2"
+        ],
+        [
+          "Aït Hamed",
+          "Stop 3"
+        ],
+        [
+          "Ijoukak",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        16,
+        47,
+        35,
+        71
+      ]
+    }
+  },
+  {
+    "slug": "atlas-mountains-mtb-adventure-8-day",
+    "name": "Atlas Mountains MTB Adventure",
+    "type": "MTB",
+    "level": "Beginner to intermediate",
+    "description": "Link Imlil and Ouirgane with the quieter Anougal tracks and a final ride across Kik.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride2.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Arrival in Marrakech",
+        "text": "Meet in the city, organise equipment and discuss the longer backcountry days.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Imlil to Asni",
+        "text": "Ride out from the upper valley on a mix of tracks and paths. A descent and river crossing lead towards Asni and the end of the first riding stage.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Tinzert to Ouirgane",
+        "text": "Climb steadily above the villages before dropping into the wooded hills near the reservoir.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Ouirgane to Aït Zitoune",
+        "text": "Head into quieter country for an overnight stay beyond the main valley. Some steep ground may require walking the bike.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Anougal to Imi n’Tala",
+        "text": "Transfer towards Anougal and follow the paths along the mountainside to the village of Imi n’Tala.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Assif Zegzawne to Ouirgane",
+        "text": "Return to higher ground for a longer ride through the valley. Regroup above Ouirgane before the final descent.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Kik Plateau to Marrakech",
+        "text": "Cross the open plateau and look back at the ridges you rode earlier in the week before returning to town.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Departure",
+        "text": "Leave Marrakech after breakfast according to your travel arrangements.",
+        "km": 0,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "luxury-atlas-morocco-mtb-4-day",
+      "atlas-enduro-trail-adventure-8-day",
+      "epic-morocco-atlas-singletrack-8-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Imlil",
+          "Stop 1"
+        ],
+        [
+          "Ouirgane",
+          "Stop 2"
+        ],
+        [
+          "Imi n’Tala",
+          "Stop 3"
+        ],
+        [
+          "Kik Plateau",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        28,
+        70,
+        36,
+        57
+      ]
+    }
+  },
+  {
+    "slug": "epic-morocco-atlas-singletrack-8-day",
+    "name": "Epic Morocco Atlas Singletrack",
+    "type": "MTB",
+    "level": "Advanced",
+    "description": "Combine the Mzik pass with ridgeline climbs and an extended singletrack day near Imidle.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride0.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Marrakech arrival",
+        "text": "Check bike setup and discuss the technical stages before heading into the mountains.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Imlil trails",
+        "text": "Travel into the foothills and ride the first sequence of climbs and descents, finishing near the village of Imlil.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Mzik crossing to Ouirgane",
+        "text": "Allow around an hour and a half on foot for the approach. Collect the bikes beyond the pass and ride towards Ouirgane.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Ouirgane to Aït Zitoune",
+        "text": "Leave the reservoir behind for a crossing into the backcountry. Expect to push briefly where the track steepens.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Aït Zitoune to Imi n’Tala",
+        "text": "Climb along a narrow ridge and work through the bends above the cultivated slopes before reaching the village.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imi n’Tala to Imidle",
+        "text": "Save energy for a long succession of singletrack sections. This is the day for riders who enjoy linking technical corners across changing ground.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Kik and the return to Marrakech",
+        "text": "Finish with a more open ride on the plateau. Meet the vehicle for the return to the city.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Departure from Marrakech",
+        "text": "Pack up after the final night and transfer to the airport.",
+        "km": 0,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-enduro-trail-adventure-8-day",
+      "morocco-singletrail-imlil-ijoukak-8-day",
+      "atlas-mountains-enduro-3-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Imlil",
+          "Stop 1"
+        ],
+        [
+          "Ouirgane",
+          "Stop 2"
+        ],
+        [
+          "Imidle",
+          "Stop 3"
+        ],
+        [
+          "Kik Plateau",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        32,
+        69,
+        22,
+        54
+      ]
+    }
+  },
+  {
+    "slug": "morocco-singletrail-imlil-ijoukak-8-day",
+    "name": "Morocco Singletrail from Imlil to Ijoukak",
+    "type": "MTB",
+    "level": "Advanced",
+    "description": "Open the week on Imlil singletrack before crossing Azzaden and riding west into the Amizmiz hills.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride3.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Arrival in Marrakech",
+        "text": "Meet in the city and prepare for the first trail day.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Riding above Imlil",
+        "text": "Transfer directly to Imlil. Warm up with a climb above the village and follow the afternoon singletrack back towards the valley.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Azzaden Valley",
+        "text": "Discuss the approach options before heading to the pass. The first rocky section beyond the saddle needs confident handling.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Ouirgane to Amizmiz",
+        "text": "Traverse the hillside and cross towards the western foothills. Continue through the villages to Aït Zitoune.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Towards Aït Hamed",
+        "text": "Follow the mountain paths above the cultivated valley and finish in the hills around Aït Hamed.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Aït Hamed to Ijoukak",
+        "text": "Work through longer stretches of singletrack and decide on the final approach to the lodge with your guide.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Ijoukak to Marrakech",
+        "text": "Make the most of the last trail morning before the transfer to the medina.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Airport transfer",
+        "text": "Leave time to check in your equipment before the flight.",
+        "km": 0,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-enduro-trail-adventure-8-day",
+      "epic-morocco-atlas-singletrack-8-day",
+      "atlas-mountains-enduro-3-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Imlil",
+          "Stop 1"
+        ],
+        [
+          "Azzaden",
+          "Stop 2"
+        ],
+        [
+          "Aït Hamed",
+          "Stop 3"
+        ],
+        [
+          "Ijoukak",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        36,
+        21,
+        45,
+        70
+      ]
+    }
+  },
+  {
+    "slug": "atlas-mountains-luxury-cycling-9-day",
+    "name": "Atlas Mountains Luxury Cycling",
+    "type": "MTB",
+    "level": "Intermediate",
+    "description": "Ride from Marrakech to the Atlas valleys, with a walking day in Imlil and two kasbah stops on the return.",
+    "km": 296,
+    "ascent": null,
+    "high": null,
+    "image": "atlas.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Marrakech arrival",
+        "text": "Settle in and organise your bike and overnight luggage.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Marrakech to Amizmiz",
+        "text": "Leave the plain for the foothills. The first long day gives you time to settle into a steady rhythm before reaching Amizmiz.",
+        "km": 66,
+        "ascent": null
+      },
+      {
+        "title": "Amizmiz to Ouirgane",
+        "text": "Follow the foothills east towards the lake basin. The shorter distance leaves time to enjoy the valley after the ride.",
+        "km": 35,
+        "ascent": null
+      },
+      {
+        "title": "Ouirgane to Imlil",
+        "text": "Climb from the lower valley into the walnut groves beneath Toubkal. Finish in Imlil for two nights.",
+        "km": 30,
+        "ascent": null
+      },
+      {
+        "title": "Walking day in the Atlas",
+        "text": "Explore the terraces and paths around Imlil on a proposed 12 km walk. The bikes stay behind today.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Imlil to Kasbah Angour",
+        "text": "Descend towards Asni before heading north through the foothills to the kasbah.",
+        "km": 52,
+        "ascent": null
+      },
+      {
+        "title": "Kasbah Angour to Bab Ourika",
+        "text": "Follow the eastern slopes towards the Ourika Valley and finish above the cultivated river corridor.",
+        "km": 52,
+        "ascent": null
+      },
+      {
+        "title": "Ourika to Marrakech",
+        "text": "Leave the mountains behind and ride towards the Haouz plain for the final night in Marrakech.",
+        "km": 61,
+        "ascent": null
+      },
+      {
+        "title": "Marrakech departure",
+        "text": "Arrange the airport transfer and return any hired equipment.",
+        "km": 0,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-mountains-to-atlantic-mtb-9-day",
+      "atlas-mountains-sahara-mtb-9-day",
+      "saghro-mtb-challenge-7-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Amizmiz",
+          "Stop 1"
+        ],
+        [
+          "Ouirgane",
+          "Stop 2"
+        ],
+        [
+          "Imlil",
+          "Stop 3"
+        ],
+        [
+          "Ourika",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        74,
+        55,
+        20,
+        65
+      ]
+    }
+  },
+  {
+    "slug": "atlas-mountains-to-atlantic-mtb-9-day",
+    "name": "Atlas Mountains to Atlantic by MTB",
+    "type": "MTB",
+    "level": "Intermediate",
+    "description": "Cross the Atlas on village trails before riding towards Imsouane and the coast at Essaouira.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "view8.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Marrakech arrival",
+        "text": "Meet in Marrakech and separate riding gear from luggage for the transfers.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Imlil to Imi Oughlad",
+        "text": "Travel up to the mountain villages and ride the valley tracks towards Imi Oughlad.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imi Oughlad to Azzaden",
+        "text": "Climb to the ridge for a view across the terraces. Descend into the valley and spend the night among the mountain villages.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Azzaden to Amizmiz",
+        "text": "Link the narrow paths above the fields with the broader tracks of the western foothills.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Amizmiz to Imouzzer",
+        "text": "Ride the last Amizmiz trails, with a road transfer connecting the mountain areas. Arrive in the hills of Ida Outanane.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imouzzer to Imsouane",
+        "text": "Follow winding lanes down through the valleys. Watch for the first open views of the ocean on the approach to Imsouane.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imsouane to Essaouira",
+        "text": "Ride the coastal section and turn inland for a change of surface. Finish the journey towards the old port of Essaouira.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Essaouira to Marrakech",
+        "text": "Spend time in the medina or walk beside the Atlantic before travelling back to Marrakech.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Departure from Marrakech",
+        "text": "Arrange pickup for the airport after the final night.",
+        "km": 0,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-mountains-luxury-cycling-9-day",
+      "atlas-mountains-sahara-mtb-9-day",
+      "saghro-mtb-challenge-7-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Imlil",
+          "Stop 1"
+        ],
+        [
+          "Azzaden",
+          "Stop 2"
+        ],
+        [
+          "Imouzzer",
+          "Stop 3"
+        ],
+        [
+          "Essaouira",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        35,
+        19,
+        45,
+        87
+      ]
+    }
+  },
+  {
+    "slug": "atlas-mountains-sahara-mtb-9-day",
+    "name": "Atlas Mountains to the Sahara Desert by MTB",
+    "type": "MTB",
+    "level": "Intermediate",
+    "description": "Follow the Ounila Valley to Aït Ben Haddou, cross Saghro and finish the southern stages among the Drâa palms.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "view6.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Marrakech arrival",
+        "text": "Meet in the city and prepare for a journey through the southern valleys.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Telouet to Aït Ben Haddou",
+        "text": "Cross the Atlas by vehicle to the Telouet area, then follow the Ounila corridor towards the fortified settlement of Aït Ben Haddou.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Skoura oasis",
+        "text": "Explore the lanes between palms and earthen garden walls. Allow time to see the different channels that water the plots.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Valley of Roses to Dadès",
+        "text": "Travel towards Kelaat M’Gouna and ride through the cultivated valley towards the red walls of Dadès.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Saghro to N’Kob",
+        "text": "Follow the rugged tracks across the volcanic hills before the long descent towards the oasis.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Drâa Valley to Zagora",
+        "text": "Ride the gravel links between palm groves and settlements along the Drâa towards Zagora.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Agdz to Marrakech via Ouarzazate",
+        "text": "Enjoy a final oasis stage before travelling back across the mountains via Ouarzazate.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Marrakech on foot",
+        "text": "Spend the day off the bike exploring the medina and its markets before the final night.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Departure",
+        "text": "Arrange the return to the airport around your flight.",
+        "km": 0,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-mountains-luxury-cycling-9-day",
+      "atlas-mountains-to-atlantic-mtb-9-day",
+      "saghro-mtb-challenge-7-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Telouet",
+          "Stop 1"
+        ],
+        [
+          "Dadès",
+          "Stop 2"
+        ],
+        [
+          "Saghro",
+          "Stop 3"
+        ],
+        [
+          "Zagora",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        28,
+        48,
+        22,
+        83
+      ]
+    }
+  },
+  {
+    "slug": "asni-amizmiz-valley-mtb-1-day",
+    "name": "Asni to Amizmiz Valley",
+    "type": "MTB",
+    "level": "Beginner to advanced",
+    "description": "Cross the red tracks above Asni and ride towards the Amizmiz plain with views over the Nfis.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "view7.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Asni to Amizmiz via Kik",
+        "text": "Transfer from Marrakech to the foothills. Climb on red earth towards the villages of the Kik Plateau, pause above the reservoir and follow the descending tracks towards the Amizmiz plain. Meet the vehicle near the end of the ride for Marrakech.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-mountains-day-marrakech-1-day",
+      "imlil-enduro-day-marrakech-1-day",
+      "ourika-valley-cycling-adventure-1-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Asni",
+          "Start"
+        ],
+        [
+          "Kik Plateau",
+          "Stop 2"
+        ],
+        [
+          "Amizmiz",
+          "Stop 3"
+        ]
+      ],
+      "heights": [
+        55,
+        27,
+        75
+      ]
+    }
+  },
+  {
+    "slug": "atlas-mountains-bike-adventure-week-7-day",
+    "name": "Atlas Mountains Bike Adventure Week",
+    "type": "MTB",
+    "level": "Intermediate",
+    "description": "Combine the streams of Imenane, the Tamatert crossing and a walk over Mzik in one mountain week.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride3.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Arrival in Marrakech",
+        "text": "Meet in Marrakech and review the vehicle transfers and the mountain walking stage.",
+        "km": 0,
+        "ascent": null
+      },
+      {
+        "title": "Tadmamt to Imsker",
+        "text": "Transfer out of the city and head over the pass towards Imsker. Settle into a village guesthouse after the opening stage.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imenane Valley",
+        "text": "Follow the water upstream past steep fields. The route rises gradually towards the upper villages and the next overnight stop.",
+        "km": 50,
+        "ascent": null
+      },
+      {
+        "title": "Tamatert to Imlil",
+        "text": "Climb the switchbacks to Tizi n’Tamatert. A longer approach can add about 10 km. Descend to Imlil with time to explore on foot.",
+        "km": 20,
+        "ascent": null
+      },
+      {
+        "title": "Mzik to Tassa Ouirgane",
+        "text": "Walk towards the pass while the bikes are carried. Remount on the far side and follow the descent into Azzaden towards Tassa Ouirgane.",
+        "km": 35,
+        "ascent": null
+      },
+      {
+        "title": "Kik to Amizmiz",
+        "text": "Pass through Asni and climb onto the plateau. The undulating final stretch leads towards Amizmiz before returning to Marrakech.",
+        "km": 40,
+        "ascent": null
+      },
+      {
+        "title": "Marrakech departure",
+        "text": "Collect your luggage and head to the airport.",
+        "km": 0,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "saghro-mtb-challenge-7-day",
+      "atlas-mountains-luxury-cycling-9-day",
+      "atlas-mountains-to-atlantic-mtb-9-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Imsker",
+          "Stop 1"
+        ],
+        [
+          "Imenane",
+          "Stop 2"
+        ],
+        [
+          "Imlil",
+          "Stop 3"
+        ],
+        [
+          "Amizmiz",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        65,
+        38,
+        26,
+        72
+      ]
+    }
+  },
+  {
+    "slug": "atlas-mountains-bike-adventure-4-day",
+    "name": "Atlas Mountains Bike Adventure",
+    "type": "MTB",
+    "level": "Intermediate",
+    "description": "Loop through Imenane, cross into Ourika and climb to the Timenkar Plateau before returning to Marrakech.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride2.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Marrakech to Imlil",
+        "text": "Travel towards the Toubkal foothills and ride into the valley. Spend the first evening in Imlil.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imenane loop",
+        "text": "Take the climb above Imlil in stages. Ride through the neighbouring valley and follow its village paths back towards your base.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Imlil to Ourika",
+        "text": "Return towards Asni for the next start. Warm up on gentler ground before crossing the ridge towards the Ourika River.",
+        "km": null,
+        "ascent": null
+      },
+      {
+        "title": "Timenkar Plateau",
+        "text": "Climb out of the river valley onto the plateau. Take time at the viewpoint before the last descent and the return to Marrakech.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-morocco-cycling-adventure-3-day",
+      "saghro-mtb-challenge-7-day",
+      "atlas-mountains-bike-adventure-week-7-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Imlil",
+          "Stop 1"
+        ],
+        [
+          "Imenane",
+          "Stop 2"
+        ],
+        [
+          "Ourika",
+          "Stop 3"
+        ],
+        [
+          "Timenkar",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        45,
+        21,
+        73,
+        29
+      ]
+    }
+  },
+  {
+    "slug": "atlas-mountains-day-marrakech-1-day",
+    "name": "Atlas Mountains Day Ride from Marrakech",
+    "type": "MTB",
+    "level": "Intermediate to advanced",
+    "description": "Climb above Imlil and stop in Ikkiss before following the Imenane Valley towards Asni.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride0.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Tamatert and the villages of Imenane",
+        "text": "Transfer from Marrakech to the Imlil area. Take the climbing road towards Tizi n’Tamatert and look across the valley before joining the village tracks. Break for lunch in Ikkiss, then descend towards Asni for the return transfer.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "ourika-valley-cycling-adventure-1-day",
+      "asni-amizmiz-valley-mtb-1-day",
+      "imlil-enduro-day-marrakech-1-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Imlil",
+          "Start"
+        ],
+        [
+          "Tamatert",
+          "2,279 m"
+        ],
+        [
+          "Ikkiss",
+          "Stop 3"
+        ],
+        [
+          "Asni",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        43,
+        18,
+        57,
+        82
+      ]
+    }
+  },
+  {
+    "slug": "imlil-enduro-day-marrakech-1-day",
+    "name": "Imlil Enduro Day from Marrakech",
+    "type": "MTB",
+    "level": "Advanced",
+    "description": "Walk up to Mzik and ride the rocky descent into Azzaden with a choice of valley exits.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "ride1.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Mzik and the Azzaden descent",
+        "text": "Start in Imlil after the journey from Marrakech. Hike to the pass while the bikes are carried, then ride the technical trail down into Azzaden. Discuss the Tizi n’Tacht option towards Imi Oughlad or follow the villages down to Ouirgane.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-mountains-enduro-3-day",
+      "atlas-mountain-biking-trails-3-day",
+      "atlas-enduro-trail-adventure-8-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Imlil",
+          "Start"
+        ],
+        [
+          "Mzik pass",
+          "Stop 2"
+        ],
+        [
+          "Azzaden",
+          "Stop 3"
+        ]
+      ],
+      "heights": [
+        51,
+        15,
+        72
+      ]
+    }
+  },
+  {
+    "slug": "ourika-valley-cycling-adventure-1-day",
+    "name": "Ourika Valley Cycling Adventure",
+    "type": "MTB",
+    "level": "Intermediate to advanced",
+    "description": "Follow the Ourika River, climb to Tizi n’Tadmamt and descend through Sidi Fares to Asni.",
+    "km": null,
+    "ascent": null,
+    "high": null,
+    "image": "atlas.webp",
+    "start": "Marrakech",
+    "stages": [
+      {
+        "title": "Ourika to Asni",
+        "text": "Begin beside the river after the transfer from Marrakech. Leave the valley on a sustained climb to the pass at approximately 1,813 m. Follow the hillside above the Haouz plain and enjoy the long descent from Sidi Fares towards Asni before returning by vehicle.",
+        "km": null,
+        "ascent": null
+      }
+    ],
+    "related": [
+      "atlas-mountains-day-marrakech-1-day",
+      "asni-amizmiz-valley-mtb-1-day",
+      "imlil-enduro-day-marrakech-1-day"
+    ],
+    "profile": {
+      "labels": [
+        [
+          "Ourika",
+          "Start"
+        ],
+        [
+          "Tadmamt",
+          "1,813 m"
+        ],
+        [
+          "Sidi Fares",
+          "Stop 3"
+        ],
+        [
+          "Asni",
+          "Stop 4"
+        ]
+      ],
+      "heights": [
+        75,
+        19,
+        42,
+        72
+      ]
+    }
+  }
+]

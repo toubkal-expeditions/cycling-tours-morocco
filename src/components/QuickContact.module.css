@@ -1,0 +1,6 @@
+.tools{position:fixed;z-index:80;right:clamp(12px,2vw,32px);bottom:calc(20px + env(safe-area-inset-bottom));display:grid;gap:10px;justify-items:center;pointer-events:none}
+.tools a,.tools button{pointer-events:auto;display:grid;place-items:center;width:52px;height:52px;border:1px solid #ffffff70;border-radius:50%;box-shadow:0 4px 18px #00271b32;background:#118751;color:white}
+.tools button{background:#123c31;color:#ffcb58;width:44px;height:44px}
+.tools a:hover,.tools button:hover{background:#07573c}
+.tools :focus-visible{outline:3px solid #f8b632;outline-offset:3px}
+@media(max-width:680px){.tools a{width:46px;height:46px}.tools{right:9px;bottom:calc(12px + env(safe-area-inset-bottom))}}

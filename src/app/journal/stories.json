@@ -1,0 +1,281 @@
+[
+  {
+    "slug": "best-time-to-cycle-morocco",
+    "topic": "Planning",
+    "title": "When to cycle in Morocco",
+    "description": "Match your travel dates to the coast, the High Atlas or the warmer valleys of the south.",
+    "terms": "Anti Atlas from Tafraoute to Aït Mansour Essaouira Argan Forest and Atlantic Coast High Atlas Singletrack",
+    "source": "/cycling-trips/trip/anti-atlas-from-tafraoute-to-ait-mansour-7-day/",
+    "fallback": "view4.webp"
+  },
+  {
+    "slug": "high-atlas-singletrack-or-enduro",
+    "topic": "MTB",
+    "title": "Singletrack or enduro in the High Atlas?",
+    "description": "Decide whether you want a journey between valleys or a week built around descents.",
+    "terms": "High Atlas Singletrack Atlas Enduro Week",
+    "source": "/cycling-trips/trip/high-atlas-singletrack-5-day/",
+    "fallback": "ride0.webp"
+  },
+  {
+    "slug": "road-cycling-dades-gorge",
+    "topic": "Road cycling",
+    "title": "Beyond the hairpins of the Dadès Gorge",
+    "description": "What the famous bends leave out of a 110 km road cycling day.",
+    "terms": "Dadès Gorge Road Ride Tizi n’Test Road Climb",
+    "source": "/cycling-trips/trip/dades-gorge-road-ride-1-day/",
+    "fallback": "view5.webp"
+  },
+  {
+    "slug": "e-mtb-range-atlas",
+    "topic": "E-MTB",
+    "title": "How far can an E-MTB go in the Atlas?",
+    "description": "Two Moroccan rides cover 35 km each. The difference in climbing changes the battery conversation.",
+    "terms": "Agafay and Lake Lalla Takerkoust by E-Bike Toubkal E-MTB from Marrakech",
+    "source": "/cycling-trips/trip/agafay-and-lake-lalla-takerkoust-by-e-bike-1-day/",
+    "fallback": "view7.webp"
+  },
+  {
+    "slug": "gravel-pistes-morocco",
+    "topic": "Gravel",
+    "title": "How to read a Moroccan gravel route",
+    "description": "Three questions that reveal more about a piste than the percentage of unpaved road.",
+    "terms": "Tizi n’Test Gravel Crossing Kik Plateau to Ouirgane",
+    "source": "/cycling-trips/trip/tizi-ntest-gravel-crossing-5-day/",
+    "fallback": "view7.webp"
+  },
+  {
+    "slug": "tafraoute-painted-rocks",
+    "topic": "Places",
+    "title": "A slow morning at the Painted Rocks",
+    "description": "Take a closer look at the short granite-country ride outside Tafraoute.",
+    "terms": "Tafraoute Painted Rocks Anti Atlas from Tafraoute to Aït Mansour",
+    "source": "/cycling-trips/trip/tafraoute-painted-rocks-1-day/",
+    "fallback": "view4.webp"
+  },
+  {
+    "slug": "choosing-between-gravel-and-mtb",
+    "topic": "Gear",
+    "title": "Gravel or MTB in Morocco?",
+    "description": "Compare the roughest sections of two Atlas rides before choosing your bike.",
+    "terms": "Morocco",
+    "source": "/journal/choosing-between-gravel-and-mtb/",
+    "fallback": "ride0.webp"
+  },
+  {
+    "slug": "a-day-above-imlil",
+    "topic": "MTB",
+    "title": "A day above Imlil",
+    "description": "Cross Tizi n’Tamatert and follow the Imenane Valley to Asni.",
+    "terms": "Morocco",
+    "source": "/journal/a-day-above-imlil/",
+    "fallback": "ride3.webp"
+  },
+  {
+    "slug": "four-days-on-the-atlantic",
+    "topic": "Places",
+    "title": "Four days on the Atlantic",
+    "description": "Follow the full itinerary around Essaouira, Cap Sim and Sidi Kaouki.",
+    "terms": "Morocco",
+    "source": "/journal/four-days-on-the-atlantic/",
+    "fallback": "ride2.webp"
+  },
+  {
+    "slug": "day-trips-from-marrakech",
+    "topic": "Planning",
+    "title": "One free day in Marrakech",
+    "description": "Choose a cycling day by the time you have, the terrain you enjoy and where you want to finish.",
+    "terms": "Agafay and Lake Lalla Takerkoust by E-Bike Asni Family Valley Ride Imlil and Tizi n’Tamatert",
+    "source": "/cycling-trips/trip/agafay-and-lake-lalla-takerkoust-by-e-bike-1-day/",
+    "fallback": "view7.webp"
+  },
+  {
+    "slug": "guided-or-independent-cycling",
+    "topic": "Planning",
+    "title": "Guided or independent cycling in Morocco?",
+    "description": "Decide which parts of the journey you want to organise yourself, from finding a trail to moving your bags.",
+    "terms": "Imlil and Tizi n’Tamatert Grand Atlas Traverse to Aït Ben Haddou",
+    "source": "/cycling-trips/trip/imlil-and-tizi-ntamatert-1-day/",
+    "fallback": "ride3.webp"
+  },
+  {
+    "slug": "morocco-cycling-difficulty",
+    "topic": "Planning",
+    "title": "How hard is a Moroccan cycling holiday?",
+    "description": "Read distance, climbing and technical difficulty together before choosing a route.",
+    "terms": "Oukaïmeden to Ourika Tizi n’Mzik and Azzaden Enduro Tizi n’Test Road Climb",
+    "source": "/cycling-trips/trip/oukaimeden-to-ourika-1-day/",
+    "fallback": "view3.webp"
+  },
+  {
+    "slug": "family-cycling-asni",
+    "topic": "Planning",
+    "title": "A family ride among the orchards of Asni",
+    "description": "Build a day around the least experienced rider, with a short loop and time to explore.",
+    "terms": "Asni Family Valley Ride Kik Plateau to Ouirgane",
+    "source": "/cycling-trips/trip/asni-family-valley-ride-1-day/",
+    "fallback": "view6.webp"
+  },
+  {
+    "slug": "packing-for-atlas-cycling",
+    "topic": "Gear",
+    "title": "What to pack for an Atlas cycling trip",
+    "description": "Separate what travels on the bike from what can wait at the guesthouse.",
+    "terms": "Toubkal Trails via Imlil and Azzaden High Atlas Singletrack",
+    "source": "/cycling-trips/trip/toubkal-trails-via-imlil-and-azzaden-3-day/",
+    "fallback": "ride3.webp"
+  },
+  {
+    "slug": "rent-or-bring-bike-morocco",
+    "topic": "Gear",
+    "title": "Hire a bike or bring your own?",
+    "description": "Compare the fit, travel costs and time involved in each option for a Moroccan riding holiday.",
+    "terms": "Marrakech and Atlas Road Cycling Atlas Enduro Week",
+    "source": "/cycling-trips/trip/marrakech-and-atlas-road-cycling-3-day/",
+    "fallback": "view5.webp"
+  },
+  {
+    "slug": "agafay-or-toubkal-ebike",
+    "topic": "E-MTB",
+    "title": "Agafay or Toubkal for a first e-bike ride?",
+    "description": "Choose between an open desert landscape and a sustained climb through the Atlas foothills.",
+    "terms": "Agafay and Lake Lalla Takerkoust by E-Bike Toubkal E-MTB from Marrakech",
+    "source": "/cycling-trips/trip/agafay-and-lake-lalla-takerkoust-by-e-bike-1-day/",
+    "fallback": "view7.webp"
+  },
+  {
+    "slug": "ebike-holiday-mixed-abilities",
+    "topic": "E-MTB",
+    "title": "An Atlas holiday for riders of different speeds",
+    "description": "How to plan four days together when some riders climb faster than others.",
+    "terms": "Atlas E-Bike Journey Toubkal E-MTB from Marrakech",
+    "source": "/cycling-trips/trip/atlas-e-bike-journey-4-day/",
+    "fallback": "view6.webp"
+  },
+  {
+    "slug": "azzaden-mountain-bike-crossing",
+    "topic": "MTB",
+    "title": "What makes the Azzaden crossing technical?",
+    "description": "A closer look at the approach to Tizi n’Mzik and the trail on the far side.",
+    "terms": "Tizi n’Mzik and Azzaden Enduro Toubkal Trails via Imlil and Azzaden",
+    "source": "/cycling-trips/trip/tizi-nmzik-and-azzaden-enduro-1-day/",
+    "fallback": "ride0.webp"
+  },
+  {
+    "slug": "middle-atlas-cedar-forest-cycling",
+    "topic": "MTB",
+    "title": "Five days among the Middle Atlas cedars",
+    "description": "See how lakes, woodland and springs shape a mountain bike journey from Ifrane.",
+    "terms": "Middle Atlas Cedar Forests High Atlas Singletrack",
+    "source": "/cycling-trips/trip/middle-atlas-cedar-forests-5-day/",
+    "fallback": "ride3.webp"
+  },
+  {
+    "slug": "kik-plateau-ride",
+    "topic": "MTB",
+    "title": "Why the Kik Plateau feels hillier than it looks",
+    "description": "Read the rolling terrain between the Atlas foothills and Ouirgane.",
+    "terms": "Kik Plateau to Ouirgane Asni Family Valley Ride",
+    "source": "/cycling-trips/trip/kik-plateau-to-ouirgane-1-day/",
+    "fallback": "atlas.webp"
+  },
+  {
+    "slug": "tizi-ntest-gravel-stages",
+    "topic": "Gravel",
+    "title": "The hardest day on a Tizi n’Test gravel crossing",
+    "description": "Look beyond the 85 km stage to understand how the five days build towards Taroudant.",
+    "terms": "Tizi n’Test Gravel Crossing Tizi n’Test Road Climb",
+    "source": "/cycling-trips/trip/tizi-ntest-gravel-crossing-5-day/",
+    "fallback": "view7.webp"
+  },
+  {
+    "slug": "gravel-bikepacking-luggage",
+    "topic": "Gravel",
+    "title": "What to carry on a Moroccan gravel crossing",
+    "description": "Plan luggage around the stretches where your bike and your overnight bag travel separately.",
+    "terms": "Tizi n’Test Gravel Crossing Atlas E-Bike Journey",
+    "source": "/cycling-trips/trip/tizi-ntest-gravel-crossing-5-day/",
+    "fallback": "view7.webp"
+  },
+  {
+    "slug": "road-bike-tizi-ntest",
+    "topic": "Road cycling",
+    "title": "Pacing the road climb to Tizi n’Test",
+    "description": "Plan a 95 km Atlas road day around the approach, the high point and the return.",
+    "terms": "Tizi n’Test Road Climb Tizi n’Test Gravel Crossing",
+    "source": "/cycling-trips/trip/tizi-ntest-road-climb-1-day/",
+    "fallback": "view5.webp"
+  },
+  {
+    "slug": "atlantic-road-casablanca-safi",
+    "topic": "Road cycling",
+    "title": "Casablanca to Safi by road bike",
+    "description": "A coastal journey in four chapters, from the waterfront at El Jadida to the cliffs above Safi.",
+    "terms": "Casablanca to Safi by Road Bike Essaouira Argan Forest and Atlantic Coast",
+    "source": "/cycling-trips/trip/casablanca-to-safi-by-road-bike-4-day/",
+    "fallback": "view8.webp"
+  },
+  {
+    "slug": "imperial-cities-by-bike",
+    "topic": "Road cycling",
+    "title": "Cycling to Rabat, Meknes and Fes",
+    "description": "Balance time on the road with the places you want to explore once the bikes are parked.",
+    "terms": "Imperial Cities Road Cycling Casablanca to Safi by Road Bike",
+    "source": "/cycling-trips/trip/imperial-cities-road-cycling-4-day/",
+    "fallback": "view8.webp"
+  },
+  {
+    "slug": "marrakech-road-cycling-weekend",
+    "topic": "Road cycling",
+    "title": "Three road rides from Marrakech",
+    "description": "Build a short training break around Asni, Ourika and the mountain road to Oukaïmeden.",
+    "terms": "Marrakech and Atlas Road Cycling Around Toubkal by Road Bike",
+    "source": "/cycling-trips/trip/marrakech-and-atlas-road-cycling-3-day/",
+    "fallback": "view5.webp"
+  },
+  {
+    "slug": "ait-mansour-gorge",
+    "topic": "Places",
+    "title": "From Tafraoute to the palms of Aït Mansour",
+    "description": "See how water changes the landscape on an Anti-Atlas cycling journey.",
+    "terms": "Anti Atlas from Tafraoute to Aït Mansour Tafraoute Painted Rocks",
+    "source": "/cycling-trips/trip/anti-atlas-from-tafraoute-to-ait-mansour-7-day/",
+    "fallback": "view4.webp"
+  },
+  {
+    "slug": "atlas-to-sahara-by-bike",
+    "topic": "Places",
+    "title": "What riding from the Atlas to the Sahara involves",
+    "description": "Follow a ten-day journey from Imlil through the Ounila Valley to Erg Chebbi.",
+    "terms": "Atlas to Sahara Expedition Jebel Saghro and Dadès Gorge",
+    "source": "/cycling-trips/trip/atlas-to-sahara-expedition-10-day/",
+    "fallback": "view2.webp"
+  },
+  {
+    "slug": "jebel-saghro-vs-high-atlas",
+    "topic": "Places",
+    "title": "Jebel Saghro or the High Atlas?",
+    "description": "Compare two mountain landscapes by the way a riding day unfolds.",
+    "terms": "Jebel Saghro and Dadès Gorge High Atlas Singletrack",
+    "source": "/cycling-trips/trip/jebel-saghro-and-dades-gorge-8-day/",
+    "fallback": "view3.webp"
+  },
+  {
+    "slug": "ait-bouguemez-cycling",
+    "topic": "Places",
+    "title": "Reading the terraces of Aït Bouguemez",
+    "description": "Take a closer look at the cultivated valley at the centre of a six-day Atlas ride.",
+    "terms": "Aït Bouguemez Happy Valley Toubkal Trails via Imlil and Azzaden",
+    "source": "/cycling-trips/trip/ait-bouguemez-happy-valley-6-day/",
+    "fallback": "atlas.webp"
+  },
+  {
+    "slug": "ounila-valley-ait-ben-haddou",
+    "topic": "Places",
+    "title": "The Ounila Valley on the way to Aït Ben Haddou",
+    "description": "Follow the changing colours of earth and architecture between Telouet and the ksar.",
+    "terms": "Grand Atlas Traverse to Aït Ben Haddou Around Toubkal by Road Bike",
+    "source": "/cycling-trips/trip/grand-atlas-traverse-to-ait-ben-haddou-8-day/",
+    "fallback": "atlas.webp"
+  }
+]
