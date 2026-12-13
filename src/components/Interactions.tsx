@@ -83,59 +83,86 @@ export function Enquiry({
         .slice(0, 10);
     }
   }, []);
+
+  const [status,setStatus]=useState("");
+  const busy=status==="Sending…";
+
   return (
     <form
       ref={ref}
-      id={tour ? "dates" : undefined}
-      onSubmit={(e) => {
+      id={tour?"dates":undefined}
+      method="post"
+
+      onSubmit={async e=>{
+
         e.preventDefault();
-        const a = document.createElement("a");
-        a.href = URL.createObjectURL(
-          new Blob(
-            [
-              "Cycling Tours Morocco\n",
-              ...Array.from(
-                new FormData(e.currentTarget),
-                ([k, v]) => k + ": " + v + "\n",
-              ),
-            ],
-            { type: "text/plain" },
-          ),
+
+        if(busy)return;
+
+        const form=e.currentTarget;
+
+        const data=Object.fromEntries(
+          new FormData(form)
         );
-        a.download = "morocco-ride.txt";
-        a.click();
-        setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-      }}
-    >
+
+        setStatus("Sending…");
+
+        try{
+
+          const r=await fetch("/api/contact/",{
+            method:"POST",
+            headers:{
+              "Content-Type":"application/json"
+            },
+            body:JSON.stringify(data)
+          });
+
+          if(!r.ok || !(await r.json()).ok)
+            throw Error();
+
+          form.reset();
+
+          setStatus(
+            "Thank you. Your enquiry was sent. We’ll reply by email."
+          );
+
+        }catch{
+
+          setStatus(
+            "We could not confirm sending. Please email info@cycling-tours-morocco.com."
+          );
+
+        }
+
+      }}>
+
       {children}
-      {tour && (
-        <>
-          <button
-            className="share"
-            type="button"
-            onClick={() =>
-              window.open(
-                "https://wa.me/212707222426?text=" +
-                  encodeURIComponent(
-                    "Hello, could you confirm dates and a price for " +
-                      tour +
-                      " with Cycling Tours Morocco?",
-                  ),
-                "_blank",
-                "noopener,noreferrer",
-              )
-            }
-          >
-            Ask us on WhatsApp ↗
-          </button>
-          <small>
-            Download saves a draft. WhatsApp opens a quote request with our team. Review the message before sending.
-          </small>
-        </>
-      )}
+
+      <input
+        hidden
+        name="Website"
+        autoComplete="off"
+      />
+
+      <button
+        className="btn"
+        type="submit"
+        disabled={busy}
+      >
+        {busy?"Sending…":"Send"}
+      </button>
+
+      <div
+        role="status"
+        style={{overflowWrap:"anywhere"}}
+      >
+        {status}
+      </div>
+
     </form>
   );
 }
+
 export function PlannerLink() {
   const [path, set] = useState("/plan-your-trip/?custom=1");
   useEffect(() => {

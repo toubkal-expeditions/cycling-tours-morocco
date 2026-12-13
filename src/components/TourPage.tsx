@@ -192,7 +192,7 @@ const cat = "/cycling-trips/" + type.toLowerCase().replaceAll(" ", "-") + "/";
             <label>
               Full name
               <input
-                name="Full name"
+                name="Name"
                 type="text"
                 required
                 autoComplete="name"
@@ -226,10 +226,7 @@ const cat = "/cycling-trips/" + type.toLowerCase().replaceAll(" ", "-") + "/";
                 placeholder="Experience, transfers or questions"
               ></textarea>
             </label>
-            <button className="btn" type="submit">
-              Download enquiry ↓
-            </button>
-          </Enquiry>
+            </Enquiry>
         </aside>
       </div>
       <div className="suggest">
