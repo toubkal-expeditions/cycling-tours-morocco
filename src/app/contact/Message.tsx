@@ -1,5 +1,5 @@
 "use client";
-import { company } from "@/data/contact";
+
 import s from "./contact.module.css";
 
 function choice(label: string, options: string[]) {
@@ -16,42 +16,66 @@ function choice(label: string, options: string[]) {
   );
 }
 
-export default function Message() {
-  return (
-    <form
-      className={s.form}
-      onSubmit={(event) => {
-        event.preventDefault();
-        const fields = new FormData(event.currentTarget);
-        const lines = ["Hello Cycling Tours Morocco,", ""];
-        fields.forEach((value, key) => {
-          const v = String(value).trim();
-          if (v) lines.push(key + ": " + v);
-        });
-        const body = encodeURIComponent(lines.join("\n"));
-        const channel = (
-          event.nativeEvent as SubmitEvent
-        ).submitter?.getAttribute("value");
-        if (channel === "email")
-          window.location.href =
-            "mailto:" +
-            company.email +
-            "?subject=Cycling%20trip%20enquiry&body=" +
-            body;
-        else
-          window.open(
-            company.whatsapp + "?text=" + body,
-            "_blank",
-            "noopener,noreferrer",
-          );
-      }}
-    >
-      <h2>Your trip enquiry</h2>
-      <p>
-        Only your name is required. Share what you know so far, or just ask a
-        question.
-      </p>
-      <fieldset>
+
+import {useState} from "react";
+
+export default function Message(){
+
+ const [status,set]=useState("");
+ const busy=status==="Sending…";
+
+ return (
+ <form
+   method="post"
+   className={s.form}
+   onSubmit={async e=>{
+
+   e.preventDefault();
+
+   if(busy)return;
+
+   const form=e.currentTarget;
+
+   set("Sending…");
+
+   try{
+
+     const res=await fetch("/api/contact/",{
+       method:"POST",
+       headers:{"Content-Type":"application/json"},
+       body:JSON.stringify(
+         Object.fromEntries(new FormData(form))
+       )
+     });
+
+     if(res.status===503){
+       set("Email service is not configured.");
+       return;
+     }
+
+     if(!res.ok||!(await res.json()).ok){
+       throw Error();
+     }
+
+     form.reset();
+
+     set("Thank you. Your enquiry was sent successfully.");
+
+   }catch{
+
+     set("Sending failed. Please email info@cycling-tours-morocco.com.");
+
+   }
+
+ }}>
+
+ <h2>Your trip enquiry</h2>
+
+ <p>Tell us about your cycling trip in Morocco.</p>
+
+ <input hidden name="Website" autoComplete="off"/>
+
+<fieldset>
         <legend>01　Your details</legend>
         <div className={s.fields}>
           <label>
@@ -65,9 +89,9 @@ export default function Message() {
             />
           </label>
           <label>
-            Email
+            Email *
             <input
-              type="email"
+              required type="email"
               name="Email"
               autoComplete="email"
               maxLength={100}
@@ -158,15 +182,33 @@ export default function Message() {
           placeholder="Tell us the tour name, flexible dates, budget or any questions."
         />
       </label>
-      <div className={s.actions}>
-        <button type="submit" value="whatsapp">
-          Open WhatsApp
-        </button>
-        <button type="submit" value="email">
-          Open email
-        </button>
-      </div>
-      <p>Review your enquiry and press Send in WhatsApp or your email app.</p>
-    </form>
-  );
+      
+
+ <div className={s.actions}>
+
+   <button
+     type="submit"
+     disabled={busy}
+     style={{
+       width:"100%",
+       background:"#123c30",
+       color:"#ffffff",
+       padding:"18px 24px",
+       borderRadius:"8px",
+       fontSize:"17px",
+       fontWeight:700,
+       cursor:busy?"wait":"pointer"
+     }}
+   >
+     {busy?"Sending…":"Send"}
+   </button>
+
+ </div>
+
+ <p role="status" aria-live="polite">
+   {status}
+ </p>
+
+ </form>
+ );
 }
