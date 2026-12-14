@@ -117,8 +117,24 @@ export function Enquiry({
             body:JSON.stringify(data)
           });
 
-          if(!r.ok || !(await r.json()).ok)
-            throw Error();
+          const result = await r.json().catch(() => null);
+
+          if (!r.ok || !result?.ok) {
+            const messages: Record<number,string> = {
+              400: "Check your name and email address.",
+              413: "Please shorten your message.",
+              415: "Invalid request format.",
+              429: "Please wait a minute before trying again.",
+              502: "Email delivery could not be confirmed.",
+              503: "The email service is unavailable."
+            };
+
+            setStatus(
+              (messages[r.status] || "Unexpected server response.")
+              + " (" + r.status + ")"
+            );
+            return;
+          }
 
           form.reset();
 
@@ -129,7 +145,7 @@ export function Enquiry({
         }catch{
 
           setStatus(
-            "We could not confirm sending. Please email info@cycling-tours-morocco.com."
+            "Connection interrupted. Delivery unconfirmed (network). Please email info@cycling-tours-morocco.com."
           );
 
         }

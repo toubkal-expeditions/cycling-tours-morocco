@@ -4,13 +4,40 @@ let count = 0;
 export async function POST(req: Request) {
   const fail = (status: number) => Response.json({ ok: false }, { status });
 
-  if (req.headers.get("content-type") !== "application/json") return fail(415);
+  if (req.headers.get("content-type")?.split(";")[0].trim().toLowerCase() !== "application/json")
+    return fail(415);
 
-  const size = Number(req.headers.get("content-length"));
+  if (!req.body) return fail(400);
 
-  if (!size || size > 16000) return fail(413);
+  const reader = req.body.getReader();
+  const bytes = new Uint8Array(16000);
+  let n = 0;
+  let d;
 
-  const d = await req.json().catch(() => null);
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+
+      if (n + value.length > bytes.length) {
+        void reader.cancel().catch(() => {});
+        return fail(413);
+      }
+
+      bytes.set(value, n);
+      n += value.length;
+    }
+
+    d = JSON.parse(
+      new TextDecoder().decode(bytes.subarray(0, n))
+    );
+
+    if (typeof d?.Email === "string")
+      d.Email = d.Email.trim();
+
+  } catch {
+    return fail(400);
+  }
 
   if (
     !d ||
@@ -23,7 +50,7 @@ export async function POST(req: Request) {
     return fail(400);
   }
 
-  const key = process.env.RESEND_API_KEY;
+  const key = process.env.RESEND_API_KEY?.trim();
 
   if (!key) return fail(503);
 
